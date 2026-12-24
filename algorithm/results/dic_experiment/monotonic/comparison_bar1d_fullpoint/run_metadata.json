@@ -1,0 +1,35 @@
+{
+  "case": "monotonic",
+  "observation_mode": "fullpoint",
+  "source_sha256": {
+    "algorithm/results/dic_experiment/monotonic/network_prediction/equiv_noisy/input.npz": "9e14498f5e81c86e918dfdb4525bcb37637f6215728ccd9c40b1f18f8d05a7e4",
+    "algorithm/results/dic_experiment/monotonic/network_prediction/equiv_noisy/prediction.npz": "2cafb8431bf717d67227b6b66ca80f012f8c7ae0889e417930cee4f270c84d20",
+    "algorithm/results/dic_experiment/monotonic/network_prediction/equiv_noisy/run_metadata.json": "59df0f708106e1e2bb9e60359c553b3605399c8c4f31fb8b5b26a70df4f004a1"
+  },
+  "gamma": 2.5595479226995333e-08,
+  "options": {
+    "max_iter": 1500,
+    "max_fun": 12000,
+    "ftol": 1e-12,
+    "gtol": 1e-08
+  },
+  "thickness_mm": 3.2,
+  "force_N": 327.3204597799999,
+  "grid": [
+    20,
+    112
+  ],
+  "stop": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "gradient_inf": 1.0900953932552878e-06,
+  "protocol": "fixed axial consistent mass",
+  "bar1d": {
+    "regional_percent": 10.417253159140092,
+    "centerline_percent": 1.4491008998965367,
+    "axial_percent": 1.5983358033066533
+  },
+  "plane2d": {
+    "regional_percent": 7.623620385073816,
+    "centerline_percent": 0.6814247433241478,
+    "axial_percent": 0.688009672135383
+  }
+}

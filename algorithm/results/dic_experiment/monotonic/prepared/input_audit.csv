@@ -1,0 +1,2 @@
+case,dic_row_step_mm,dic_col_step_mm,points,frame_count,points_inside,points_outside,x_min_mm,x_max_mm,y_min_mm,y_max_mm
+observation_1,0.8675602466687777,0.8675602428247943,2794,1,2794,0,-7.105427357601002e-15,109.314,-1.7763568394002505e-15,18.22

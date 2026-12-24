@@ -1,0 +1,49 @@
+{
+  "case_id": "central_minimum",
+  "fem_x_infill_percent": [
+    100,
+    90,
+    70,
+    60,
+    70,
+    90,
+    100
+  ],
+  "manufacturing_infill_percent": [
+    100,
+    90,
+    70,
+    60,
+    70,
+    90,
+    100
+  ],
+  "forward_source": "frozen_stage_2",
+  "input_figure_panel_c": "Layerwise forward relative residuals",
+  "full_forward_figure": "dic_calibrated_forward_displacement_and_relative_residuals.pdf",
+  "displacement_rms_scale_mm": [
+    0.1075576356422673,
+    0.0069315911292302
+  ],
+  "source_sha256": {
+    "algorithm\\results\\dic_experiment\\central_minimum\\prepared\\run_metadata.json": "d7c8b78b175623b9445f64f926a8521ad75a2b4837ea220fa06e913e0751ae01",
+    "algorithm\\results\\dic_experiment\\central_minimum\\prepared\\fields.npz": "e97ba921305d0def16fed9e69f1cc252bb02b98b847cef82af4ce5a5abfd7841",
+    "experiment\\calibration_central_minimum\\results\\fit\\group_summary.csv": "e6917d5a496b9d7e45edb9eb133b426c2cb391998d054d4628763a15558e6615",
+    "experiment\\calibration_central_minimum\\results\\fit\\infill_modulus_mean_sd.pdf": "184874a442b7acf30c42e52863b996a9771bb3a5f3e13f31b4a2e6ac932b6500",
+    "algorithm\\results\\dic_experiment\\central_minimum\\forward_calibrated\\run_metadata.json": "0f7a790cdce191356fb009724501e01c85549eb1fee32ae88081aebc0f7fa2b2",
+    "algorithm\\results\\dic_experiment\\central_minimum\\forward_calibrated\\nu_0.30\\fields.npz": "2992e1649ff7e1bb876296fee4056e836cf55259c63d08fa954cc19575470244",
+    "algorithm\\results\\dic_experiment\\central_minimum\\forward_calibrated\\nu_0.30\\observation_1\\point_fields.csv": "ae778e7ff4f83f38673426d0df6b43b6455d363df95163c94365cd9310e6e384"
+  },
+  "command": [
+    "algorithm/script/dic2d_02_plot_forward.py",
+    "--experimental-inputs",
+    "--input",
+    "algorithm\\results\\dic_experiment\\central_minimum\\prepared",
+    "--calibration",
+    "experiment\\calibration_central_minimum\\results\\fit\\group_summary.csv",
+    "--forward-source",
+    "algorithm\\results\\dic_experiment\\central_minimum\\forward_calibrated",
+    "--output",
+    "algorithm\\results\\dic_experiment\\central_minimum\\comparison\\figures"
+  ]
+}

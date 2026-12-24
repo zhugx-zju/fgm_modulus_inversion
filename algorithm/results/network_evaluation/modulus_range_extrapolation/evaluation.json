@@ -1,0 +1,221 @@
+{
+  "status": "completed",
+  "settings": {
+    "length_mm": 110.0,
+    "width_mm": 20.0,
+    "equality_rtol": 1e-08,
+    "materials": {
+      "bil": {
+        "Ex": 1.14,
+        "Ey": 0.94
+      },
+      "exp": {
+        "Ex": 0.7788007830714049,
+        "Ey": 1.3099644507332473
+      },
+      "grf": {
+        "grf_E_min": 1600.0,
+        "grf_E_max": 1880.0,
+        "grf_sigma_g": 1.0,
+        "grf_ell": 20.0,
+        "grf_seed": 20261202
+      },
+      "grf_alternative": {
+        "grf_E_min": 1150.0,
+        "grf_E_max": 2200.0,
+        "grf_sigma_g": 1.0,
+        "grf_ell": 22.0,
+        "grf_seed": 20261217
+      }
+    },
+    "cases": [
+      [
+        "bil_baseline",
+        "bil",
+        2000.0,
+        280.0
+      ],
+      [
+        "exp_baseline",
+        "exp",
+        2000.0,
+        280.0
+      ],
+      [
+        "grf_baseline",
+        "grf",
+        2000.0,
+        280.0
+      ],
+      [
+        "exp_high_10x",
+        "exp",
+        20000.0,
+        4200.0
+      ],
+      [
+        "grf_low_10x",
+        "grf",
+        200.0,
+        14.0
+      ],
+      [
+        "exp_high_100x",
+        "exp",
+        200000.0,
+        56000.0
+      ],
+      [
+        "grf_low_100x",
+        "grf",
+        20.0,
+        1.12
+      ],
+      [
+        "bil_in_range",
+        "bil",
+        2500.0,
+        290.0
+      ],
+      [
+        "exp_high",
+        "exp",
+        30000.0,
+        5600.0
+      ],
+      [
+        "grf_low",
+        "grf",
+        150.0,
+        12.0
+      ],
+      [
+        "grf_low_alternative",
+        "grf_alternative",
+        150.0,
+        12.0
+      ]
+    ],
+    "figure_cases": [
+      "bil_in_range",
+      "exp_high",
+      "grf_low_alternative"
+    ],
+    "output": "algorithm\\results\\network_evaluation\\modulus_range_extrapolation"
+  },
+  "figure_cases": [
+    "bil_in_range",
+    "exp_high",
+    "grf_low_alternative"
+  ],
+  "shape": [
+    24,
+    112
+  ],
+  "conditions": {
+    "length_mm": 110.0,
+    "width_mm": 20.0,
+    "thickness_mm": 3.2,
+    "nu": 0.3,
+    "noise_percent": 0.0
+  },
+  "nominal_modulus_range_MPa": [
+    800.0,
+    3500.0
+  ],
+  "nominal_force_range_N": [
+    100.0,
+    500.0
+  ],
+  "observations": "New finite-element displacement solutions for each prescribed modulus field and tensile force.",
+  "checkpoint": "algorithm\\results\\network_training\\equiv_noisy\\model.pt",
+  "checkpoint_sha256": "77c1b0813448e7a3c7c635fb443bbaccf51e33c8ecc6a26c4b1478178cd0f707",
+  "dataset_manifest_sha256": "5ba7ecfedcffc11a7b7a5e1b8699cbe6c68f4c6143fb7e898efafc38d9748a20",
+  "protocol_source": "checkpoint",
+  "normalization": {
+    "length_mm": 100.0,
+    "force_N": 300.0,
+    "modulus_MPa": 1830.519648846803,
+    "force_per_thickness_N_per_mm": 93.75,
+    "displacement_mm": 0.05121496513793826,
+    "method": "Equal parent contributions; area-weighted geometric mean of stored nodal labels.",
+    "training_parent_count": 14000,
+    "training_parent_ids_sha256": "7964f631656dcb249d5aa2f2051fbe8d85574b6fc007db9c2bb4fac6370e63d1"
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_version": "2.11.0+cpu",
+  "python_version": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:16:45) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "command": [
+    "algorithm/script/run_network.py",
+    "--modulus-range",
+    "algorithm/results/network_training/equiv_noisy/model.pt",
+    "--output",
+    "algorithm/results/network_evaluation/modulus_range_extrapolation_run04",
+    "--no-plots"
+  ],
+  "source_sha256": {
+    "config.py": "c4f1c480bf5b7d32d0f4e188bb4875de3a72a283b036d7be11870a1d46736057",
+    "fgm_asm/__init__.py": "eea06c1e7cf5ffe79e033adf820c112401b646430f4bcf3655fbdc13862c9c34",
+    "fgm_asm/bar1d.py": "11ace48a6d39984078f61e65772b828fb309e198a98e5044d5f68abee752c9f9",
+    "fgm_asm/fem_forward.py": "d5ec14e5171637cf255fc46ba1cb32ccacbcbb6df2a54baddc48f0960c232ee6",
+    "fgm_asm/grf.py": "a46466b66001e40c4dbdeb6d1753511af5788dd67479d6db71006461a1b5eb46",
+    "fgm_asm/inverse_solver.py": "2c0f7ffbcbae668141bc7ad6b8f3d72af2b0e0454924594743532e95b889f738",
+    "fgm_asm/l_curve.py": "74e0f900cf12de52c8ed86ccfd12dd0aa484968a36a1dce9eb006e4308c82788",
+    "fgm_asm/load_case.py": "bdc0fc7e2af08cd66850b7f943b71e2400ed84565b18262cca11199b0ee5e77b",
+    "fgm_asm/material.py": "e215ac22b4dac16bccc172362a23f7b54a1a5c9dd7f94790cb734b6e644c01ca",
+    "fgm_asm/mesh.py": "c3c417b9d542b5747de90f80dbcd21a70c9974b0f544e44711d3c4961e53fce9",
+    "fgm_asm/observation.py": "dc82b0a2b3041d6808d87907059e7b57dfce4201fafcd79d6a984a17fc448e1a",
+    "fgm_asm/regularization.py": "655b58cb8ff1c8c574574cfc6224e4efdae452647b3eda06fb2071391b8ca6ca",
+    "fgm_asm/research.py": "cfd0e949abffbe2047f1357fbd3253d39e1d1ef2554790900f7251e682c6d0b8",
+    "geometry/__init__.py": "867513fd454bc7466c7038f7e65877ff34045b62e22f6c6bf303fd57f1ff2531",
+    "geometry/plot_specimen.py": "b6ffc7b37f4e57cfe121fdae53c3b6e1ff54c84f896872c957a585c42a282e09",
+    "geometry/specimen.py": "db232bcb5a27888ab20c6f03898707879a725a4f99fdc455de204d47c5b50caf",
+    "geometry/stl_builders.py": "4f25095b8e84f7f3279a407519642344af07fdccdc4d38e21f8b00c4b866d8e9",
+    "igfe_unet/architectures/losses.py": "b3abc0843660461265b885d49570b3c33562fff5cdde99b0420259bdfc8b6ea8",
+    "igfe_unet/architectures/unet.py": "8ff0cfe2534fdce67954e155f0886c7f24940f43db195f6e3ca02f5ea385bdd8",
+    "igfe_unet/model/test.py": "62bfe8dad9f77eafedb3aa1dd2c5bac7f97a7c08060c819a6b73c0e59cad3cd9",
+    "igfe_unet/model/train.py": "7664e0ac0efd48aa1473600e06d16f01b21805e2d4cd06012c0745f1b01cf4cc",
+    "igfe_unet/utils/utils_data.py": "4ead3db5519f2b0849a468c1340bed56bd697b6ccfa8ceff9e9f42c71a136d95",
+    "igfe_unet/utils/utils_process.py": "64f5425726813d33642d0f9b714f48c3dee237a4915113c5c4aa78415bfb9b47",
+    "igfe_unet/utils/utils_test.py": "ab9523cbbd8eb805453e680b2993e24cff62ff93ccc664b41a0741d40e8be46f",
+    "igfe_unet/utils/utils_training.py": "26cd2d3a0ff3cdf394d04f37f656e0ee70507865284dab0f3b9e08f992bc6346",
+    "lib/__init__.py": "cee96f9d84d28c0a84b710640de16b3544a2187987c25735016fc188df7db10e",
+    "lib/bar1d_workflow.py": "feba0e978bca44a62946a3f78bafb7e48dc20529afb141753c47128ba6fae861",
+    "lib/calibration_analysis.py": "8068d0844b04b49d0be6ac5622d622cee6ec640de5b533cbf8620f1ffd169c6e",
+    "lib/calibration_reference.py": "3d61085297a5f78171589704aca740ffebc019fea59e58f9670b4126a296cb6d",
+    "lib/calibration_workflow.py": "fca1ba0b53d6781c799b2c872950d88735bca1b186f52fd6d9610165d622d7af",
+    "lib/config_utils.py": "425fab54f6dcaf9823e6c65c8eeaedbe3fe942d5b2f49fa4b7aef7fc6ba38ceb",
+    "lib/dic_case_workflow.py": "3b421253e6108d31c14315f1720ba38c991166a066f395821bf88c846fb85d0a",
+    "lib/dic_preprocessing.py": "57c87b9e2e368c3cf801f45d8430e4e182023b5945b9be476dd2a267acf6251e",
+    "lib/experiment_data.py": "5be4836082807c50cea74b0c259fb34db7eca45d283d46ada92d8a4197467cfe",
+    "lib/io_utils.py": "6e1f93b574826d69bd342acab1cfa92ca339315be4a1522d533999952163a62d",
+    "lib/material_regions.py": "247cfaab65ea084d04175466c37a6241018586a67b0d3b20111fa81aed0b2e7c",
+    "lib/results_io.py": "ca6d40020ef2a21c8637a42a22f5544068b2f4193284f367f227547b1e794e03",
+    "lib/run_layout.py": "da7b936be15a8add451f0c3c77ca2edf90b75596be042bb40c90b72aea1d4644",
+    "lib/tensile_calibration.py": "75da43e119a2aea383252dc0c774f2c0cbc45fe214e56fc22dae5d3c24910c5f",
+    "script/__init__.py": "60b6c4895e184cc01cb63d8541fefdbf34d97e84464799ecbd9c96bb3d3f6c9c",
+    "script/_bootstrap.py": "6b5411696b0ac51cccf9ada8ffdc38ace9db1b0b039ac08c95c2b6eb2d6ab688",
+    "script/bar1d_displacement_01_inverse.py": "2919de73466db612987dd09d68239e8e4485a9400b88509b7858e6062c96e547",
+    "script/bar1d_displacement_01_plot_inverse.py": "fdcf75acee89c2ac0f2bff5caa6ca1f26f4c88cfa5b81f5cc817cfcf2f9d18f7",
+    "script/dic2d_01_plot_inputs.py": "707630082a22209e091cce992622240cc9940a8bf0275f8b9ad937f5919e8e8d",
+    "script/dic2d_01_prepare.py": "0a0c35b2ebb05718904d092d8dce5eea6ec2b5bfc70dba51354713d64bed0b5d",
+    "script/dic2d_02_forward_calibrated.py": "bad5cf343b77a87c5752c137f4ec7e741105bc0444a4c5c56c3ac41b83762fe1",
+    "script/dic2d_02_plot_forward.py": "6ca3c5865bf9c4bcae670b282743e752292a78005b85308ed2ee0bcb095d3546",
+    "script/dic2d_03_inverse.py": "4f33eb46819222d3e2485d2b101f38227f301c0c6a59812198fc3529b3f4ac5e",
+    "script/dic2d_03_plot_inverse.py": "2c867c55d72ae6a8c80cd8ae8cee3225094898689013b39d0f992b37a87e90c0",
+    "script/dic2d_04_compare.py": "fea282c5f927f19b2bfd1480f192462b9287912e14993216b1dbef1a16a13c4a",
+    "script/dic2d_04_plot_comparison.py": "4a3127a5c93c623217dbdedf6812ffb28f1c32d7cd65b5f0d4ce183479bbc8ca",
+    "script/geometry_01_generate.py": "c6b8dcc454635a80badfe12b7c3212f32c859c068f5cf03d736194eadeec98b0",
+    "script/geometry_02_plot.py": "cc8e5af878f0909a2d022074b33915ebe3e5a7fb5941587f6e859bc8f2e97e6e",
+    "script/material_01_fit.py": "2dbf80a1ee6f2cb943577f7d05655d9d36db3a9d3e9f5181e0fe7521890404a8",
+    "script/material_01_plot.py": "4cb259ba5ce0fd62188acedb2fe82a06feef79da6bec1a6ad48677b83099bfd8",
+    "script/network_01_generate_data.py": "a8d75f0edeeac6e14d4bfe7f112dcc2f75253b0ed34cf7038849121418fc4d6b",
+    "script/network_02_predict_dic.py": "8bc2b693e82ca3ca7fdd57e48eede0db070384f65e9e4c02c5041af2d9ec0b2b"
+  },
+  "files": {
+    "fields.npz": "bbda803f09af24fcc0a259d4b99008bb80eb7efc478b0c124898a20f4ea72da0",
+    "case_metrics.csv": "3fd2f70d797d4b99f81f47ff0125dfac3d99028cf71e88ee40dc5a456319c77b"
+  }
+}

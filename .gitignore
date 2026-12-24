@@ -1,0 +1,12 @@
+# Generated synthetic dataset (large; regenerate via network_01_generate_data.py)
+/algorithm/data/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# OS metadata
+.DS_Store
+Thumbs.db

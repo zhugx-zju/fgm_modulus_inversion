@@ -1,0 +1,21 @@
+{
+  "stages": {
+    "prepared": {
+      "path": "algorithm/results/dic_experiment/central_minimum/prepared",
+      "status": "prepared"
+    },
+    "forward_calibrated": {
+      "path": "algorithm/results/dic_experiment/central_minimum/forward_calibrated",
+      "status": "computed"
+    },
+    "adjoint_inverse": {
+      "path": "algorithm/results/dic_experiment/central_minimum/adjoint_inverse",
+      "status": "computed"
+    },
+    "network_prediction_equiv_noisy": {
+      "path": "algorithm/results/dic_experiment/central_minimum/network_prediction/equiv_noisy",
+      "status": "completed"
+    }
+  },
+  "case_id": "central_minimum"
+}

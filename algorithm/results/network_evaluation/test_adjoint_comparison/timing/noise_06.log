@@ -1,0 +1,19 @@
+Starting L-BFGS-B optimization in m = ln(E) space...
+  Initial modulus: min=1830.5196, max=1830.5196, mean=1830.5196
+  Max iterations: 1500, ftol: 1.00e-12, gtol: 1.00e-08
+  Iteration   10: Cost = 4.641436e-02, ||grad_m|| = 1.594463e-02
+  Iteration   20: Cost = 2.511725e-02, ||grad_m|| = 1.345299e-03
+  Iteration   30: Cost = 2.453361e-02, ||grad_m|| = 7.091251e-04
+  Iteration   40: Cost = 2.436092e-02, ||grad_m|| = 9.476431e-04
+  Iteration   50: Cost = 2.430516e-02, ||grad_m|| = 1.968124e-04
+  Iteration   60: Cost = 2.429006e-02, ||grad_m|| = 1.046342e-04
+  Iteration   70: Cost = 2.428787e-02, ||grad_m|| = 6.489086e-05
+  Iteration   80: Cost = 2.428747e-02, ||grad_m|| = 1.614405e-05
+  Iteration   90: Cost = 2.428740e-02, ||grad_m|| = 8.185288e-06
+  Iteration  100: Cost = 2.428738e-02, ||grad_m|| = 3.807300e-06
+  Iteration  110: Cost = 2.428738e-02, ||grad_m|| = 2.215567e-06
+  Iteration  120: Cost = 2.428738e-02, ||grad_m|| = 5.244686e-07
+  Iteration  130: Cost = 2.428738e-02, ||grad_m|| = 7.998879e-07
+  Iteration  140: Cost = 2.428738e-02, ||grad_m|| = 1.531131e-07
+  Optimization completed: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+  Final modulus: min=1388.4078, max=2971.9488, mean=2161.3157

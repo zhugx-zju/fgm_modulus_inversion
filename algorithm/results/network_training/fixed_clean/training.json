@@ -1,0 +1,202 @@
+{
+  "status": "completed",
+  "model_name": "MSE",
+  "dataset_root": "algorithm/data",
+  "dataset_manifest_sha256": "5ba7ecfedcffc11a7b7a5e1b8699cbe6c68f4c6143fb7e898efafc38d9748a20",
+  "normalization": {
+    "length_mm": 100.0,
+    "force_N": 300.0,
+    "modulus_MPa": 1830.519648846803,
+    "force_per_thickness_N_per_mm": 93.75,
+    "displacement_mm": 0.05121496513793826,
+    "method": "Equal parent contributions; area-weighted geometric mean of stored nodal labels.",
+    "training_parent_count": 14000,
+    "training_parent_ids_sha256": "7964f631656dcb249d5aa2f2051fbe8d85574b6fc007db9c2bb4fac6370e63d1"
+  },
+  "prediction_protocol": {
+    "schema_version": 1,
+    "mesh_settings": {
+      "density_x": 1.0,
+      "density_y": 1.0,
+      "min_nodes": 20,
+      "pooling_stages": 2
+    },
+    "thickness_mm": 3.2,
+    "nu": 0.3,
+    "loading_mode": "two_end_traction",
+    "units": {
+      "length": "mm",
+      "displacement": "mm",
+      "force": "N",
+      "modulus": "MPa",
+      "force_cache": "N/mm"
+    },
+    "conditions_columns": [
+      "L_mm",
+      "H_mm",
+      "F_N"
+    ],
+    "displacement_channels": [
+      "ux",
+      "uy"
+    ],
+    "array_order": "sample,channel,y,x",
+    "coordinate_frame": "x in [0,L], y in [0,H], origin at lower-left",
+    "displacement_gauge": "ux(0,0)=uy(0,0)=uy(L,0)=0",
+    "dic_interpolation": "local bilinear interpolation on measured affine lattice; no extrapolation or hole filling",
+    "training_ranges": {
+      "width_mm": [
+        16.0,
+        24.0
+      ],
+      "aspect_ratio": [
+        4.0,
+        8.0
+      ],
+      "force_N": [
+        100.0,
+        500.0
+      ],
+      "modulus_MPa": [
+        800.0,
+        3500.0
+      ]
+    }
+  },
+  "model_spec": {
+    "nfilters": [
+      2,
+      32,
+      64,
+      128
+    ],
+    "kernel_size": 3,
+    "use_batch_norm": true
+  },
+  "settings": {
+    "device": "auto",
+    "method": "MSE",
+    "modulus_scale": "global",
+    "min_axial_strain": 1e-06,
+    "displacement_correction": false,
+    "axial_first_pool": false,
+    "axial_second_pool": false,
+    "physics_weight": 1.0,
+    "physics_gradient": "explicit",
+    "learning_rate": 0.0003,
+    "epochs": 2000,
+    "lr_patience": 10,
+    "stop_patience": 25,
+    "gradient_clip": 1.0,
+    "cpu_threads": 1,
+    "output": "algorithm/results/network_training/equiv_noisy"
+  },
+  "epochs_requested": 2000,
+  "selection_metric": "validation_mae_MPa",
+  "source_sha256": {
+    "config.py": "90bdcfeef9f2bc58e01d58d2047781d9b559043748fb92b43b6be5b5d87fe9d2",
+    "fgm_asm/__init__.py": "eea06c1e7cf5ffe79e033adf820c112401b646430f4bcf3655fbdc13862c9c34",
+    "fgm_asm/bar1d.py": "11ace48a6d39984078f61e65772b828fb309e198a98e5044d5f68abee752c9f9",
+    "fgm_asm/fem_forward.py": "d5ec14e5171637cf255fc46ba1cb32ccacbcbb6df2a54baddc48f0960c232ee6",
+    "fgm_asm/grf.py": "671d67f4828f2fe3cc9cea642cf07904fe93e26d02d5091401f20b5785e305e0",
+    "fgm_asm/inverse_solver.py": "2c0f7ffbcbae668141bc7ad6b8f3d72af2b0e0454924594743532e95b889f738",
+    "fgm_asm/l_curve.py": "74e0f900cf12de52c8ed86ccfd12dd0aa484968a36a1dce9eb006e4308c82788",
+    "fgm_asm/load_case.py": "d8dbb239fc8be65b0667164eea046907f10e394de5b266e94c17894636a4be23",
+    "fgm_asm/material.py": "d16e15bd1202fd206e0a74e7ff357d315db547e163289d305356f5df34b08b75",
+    "fgm_asm/mesh.py": "c3c417b9d542b5747de90f80dbcd21a70c9974b0f544e44711d3c4961e53fce9",
+    "fgm_asm/observation.py": "dc82b0a2b3041d6808d87907059e7b57dfce4201fafcd79d6a984a17fc448e1a",
+    "fgm_asm/regularization.py": "655b58cb8ff1c8c574574cfc6224e4efdae452647b3eda06fb2071391b8ca6ca",
+    "fgm_asm/research.py": "c64bea8c021ac676f9c17329a782502213a8f966cfb56b42eba411473e3a2373",
+    "geometry/__init__.py": "867513fd454bc7466c7038f7e65877ff34045b62e22f6c6bf303fd57f1ff2531",
+    "geometry/plot_specimen.py": "89658ba6c4ebf55de1596e0c386ffe5d4c077022d0d435d41e9c3b3a4dd94d6f",
+    "geometry/specimen.py": "db232bcb5a27888ab20c6f03898707879a725a4f99fdc455de204d47c5b50caf",
+    "geometry/stl_builders.py": "4f25095b8e84f7f3279a407519642344af07fdccdc4d38e21f8b00c4b866d8e9",
+    "igfe_unet/architectures/losses.py": "b3abc0843660461265b885d49570b3c33562fff5cdde99b0420259bdfc8b6ea8",
+    "igfe_unet/architectures/unet.py": "96a277fd65fb17f345a60368db6acc0e25d2813aabb5781863c129b69c93a4ac",
+    "igfe_unet/model/test.py": "a68b5ef9d92cfbcda84a0092e18abfede86fb80874d2311d9a9d5dd41412340b",
+    "igfe_unet/model/train.py": "072318296b4c11e72763317c6788330fb2c3ac39e8985ab30e2479d06bf9ecb8",
+    "igfe_unet/utils/utils_data.py": "25c82537dee35650bdbd38e664aeee5f662b261858e03e00f1e7150c3bf1ecaa",
+    "igfe_unet/utils/utils_process.py": "64f5425726813d33642d0f9b714f48c3dee237a4915113c5c4aa78415bfb9b47",
+    "igfe_unet/utils/utils_test.py": "94160ff0a3d036a3188fd12f3f47b3d6970a44dddccff9d65d27563339e4edde",
+    "igfe_unet/utils/utils_training.py": "26cd2d3a0ff3cdf394d04f37f656e0ee70507865284dab0f3b9e08f992bc6346",
+    "lib/__init__.py": "cee96f9d84d28c0a84b710640de16b3544a2187987c25735016fc188df7db10e",
+    "lib/bar1d_workflow.py": "1b6b58f3911a4068af929ad094296b4d650af5a035b41f98bda9f346d23e82d5",
+    "lib/calibration_analysis.py": "9eaa25a19dcdd2b993a6b4b02120bdb2637c0a537e873f8f45773715a4085b6f",
+    "lib/calibration_reference.py": "7fa841ee38decc5d23c528a3b32ea4710edacb0580f1343ab79bad579fa74f7a",
+    "lib/calibration_workflow.py": "8790b5581acb3c734616d053e029cfe8eb735e9a6d2e1550165468a5bbae426d",
+    "lib/config_utils.py": "27fbf7766c449dbe02838cd4e63fcb4eef2733f37948ac88101efa90b65ce0d2",
+    "lib/dic_case_workflow.py": "93a8b2a5d114a9681454e2afd163d3c9f850c78653c56f7e381667dae22120cf",
+    "lib/dic_preprocessing.py": "0bfb1d2be2d9d52879d116531c20c0e503d7761e3ba79543736605ab7ae4c95c",
+    "lib/experiment_data.py": "f7c39f6bfdd9e092e1f893fec1792a2dd03ba2e04528aae871633868acda64c4",
+    "lib/io_utils.py": "be64bd808fdb2cc75c19208326cc38d572369f08cdf2f8749ff2a24b2f8b3e55",
+    "lib/material_regions.py": "247cfaab65ea084d04175466c37a6241018586a67b0d3b20111fa81aed0b2e7c",
+    "lib/results_io.py": "09587540d442491d3a55e1554da2e19d1df48200d3c690bb0299b10e414843e2",
+    "lib/run_layout.py": "2cd80b15ebe762bc0d6bd53eedfb9b1c4b9b3cb7014b3ab6129174c369d0c768",
+    "lib/tensile_calibration.py": "59ac0f12026ce40a5875eb70a0effc1141a68723fa969d23db067b98250e6b8c",
+    "script/__init__.py": "60b6c4895e184cc01cb63d8541fefdbf34d97e84464799ecbd9c96bb3d3f6c9c",
+    "script/_bootstrap.py": "6b5411696b0ac51cccf9ada8ffdc38ace9db1b0b039ac08c95c2b6eb2d6ab688",
+    "script/bar1d_displacement_01_inverse.py": "2919de73466db612987dd09d68239e8e4485a9400b88509b7858e6062c96e547",
+    "script/bar1d_displacement_01_plot_inverse.py": "fdcf75acee89c2ac0f2bff5caa6ca1f26f4c88cfa5b81f5cc817cfcf2f9d18f7",
+    "script/dic2d_01_plot_inputs.py": "decdb337add11ad078963e008c49f49cbc621e95ca1a73a7ada117ed38d2db9a",
+    "script/dic2d_01_prepare.py": "bbf14fe7420ab4df7355794383cb7e1ea4337f56f9a8042fffb9d96acd9dc099",
+    "script/dic2d_02_forward_calibrated.py": "bad5cf343b77a87c5752c137f4ec7e741105bc0444a4c5c56c3ac41b83762fe1",
+    "script/dic2d_02_plot_forward.py": "bea5b5874caf010a53260f072fa2eb5c176328512d7c60c5bc5e895713d9dac3",
+    "script/dic2d_03_inverse.py": "2fad207468869e44cb5399927dab02ac15e6ad3779c88a5c710e9c277af6c0fd",
+    "script/dic2d_03_plot_inverse.py": "2c867c55d72ae6a8c80cd8ae8cee3225094898689013b39d0f992b37a87e90c0",
+    "script/dic2d_04_compare.py": "fea282c5f927f19b2bfd1480f192462b9287912e14993216b1dbef1a16a13c4a",
+    "script/dic2d_04_plot_comparison.py": "4a3127a5c93c623217dbdedf6812ffb28f1c32d7cd65b5f0d4ce183479bbc8ca",
+    "script/geometry_01_generate.py": "c6b8dcc454635a80badfe12b7c3212f32c859c068f5cf03d736194eadeec98b0",
+    "script/geometry_02_plot.py": "cc8e5af878f0909a2d022074b33915ebe3e5a7fb5941587f6e859bc8f2e97e6e",
+    "script/material_01_fit.py": "4eaa10ffd9130fce7997a22ec47339a61af08fc1e554931841a5c04aa64463bd",
+    "script/material_01_plot.py": "ac4e2225dd66a782ff1f959ae1a9c5a3340aeab8516f3090cbed51dd19043161",
+    "script/network_01_generate_data.py": "a8d75f0edeeac6e14d4bfe7f112dcc2f75253b0ed34cf7038849121418fc4d6b",
+    "script/network_02_predict_dic.py": "006f4e9e68466ed816063a70040359bb04f6aa0d2c933b99171b9b444fb6f28a"
+  },
+  "torch_version": "2.14.1+cu126",
+  "device": "cuda:0",
+  "command": [
+    "algorithm/script/run_network.py",
+    "--network-train",
+    "--method",
+    "MSE",
+    "--dataset-root",
+    "algorithm/data",
+    "--modulus-scale",
+    "global",
+    "--epochs",
+    "2000",
+    "--no-plots",
+    "--output",
+    "algorithm/results/network_training/fixed_clean",
+    "--train-noise-levels",
+    "0"
+  ],
+  "reader_settings": {
+    "dataset_root": "algorithm/data",
+    "batch_size": 16,
+    "seed": 20261109,
+    "num_workers": 0,
+    "pin_memory": false,
+    "verify_hashes": true,
+    "tensor_dtype": "float32",
+    "physics_cache_size": 4,
+    "noise_percent": 0.0,
+    "train_noise_levels": [
+      0.0
+    ],
+    "loading_mode": "resident"
+  },
+  "resident_bytes": {
+    "train": 2362535904,
+    "val": 693321696
+  },
+  "epochs_completed": 171,
+  "selected_epoch": 146,
+  "validation_mae_MPa": 174.8266183795929,
+  "stop_reason": "validation_patience",
+  "elapsed_seconds": 607.836239101016,
+  "files": {
+    "model.pt": "5fd9a3e04aeff8b51724ba1cfc9a6ebf895ac3753f710205385e134654773768",
+    "history.csv": "cf6028a8c7387a7d375033ad5836dd24b43dd94ead712fbce72d22df6a4a9236"
+  }
+}

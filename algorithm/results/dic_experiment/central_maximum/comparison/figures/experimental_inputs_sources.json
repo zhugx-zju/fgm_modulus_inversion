@@ -1,0 +1,49 @@
+{
+  "case_id": "central_maximum",
+  "fem_x_infill_percent": [
+    70,
+    80,
+    90,
+    100,
+    90,
+    80,
+    70
+  ],
+  "manufacturing_infill_percent": [
+    70,
+    80,
+    90,
+    100,
+    90,
+    80,
+    70
+  ],
+  "forward_source": "frozen_stage_2",
+  "input_figure_panel_c": "Layerwise forward relative residuals",
+  "full_forward_figure": "dic_calibrated_forward_displacement_and_relative_residuals.pdf",
+  "displacement_rms_scale_mm": [
+    0.087068587128181,
+    0.0050643791845717
+  ],
+  "source_sha256": {
+    "algorithm\\results\\dic_experiment\\central_maximum\\prepared\\run_metadata.json": "15b8fa7fa735fb287904abbba92e532d6fdb6d71b010c3de528f109f71bf4559",
+    "algorithm\\results\\dic_experiment\\central_maximum\\prepared\\fields.npz": "ccf73098ca3716445bd74cf6c46682f027ec413a35bd9ff127205a6051b67662",
+    "experiment\\calibration_central_maximum\\results\\fit\\group_summary.csv": "ad93c93ceb70a375d316946b4e60d0cfae9a737f363e02d581199e0da0acf5e3",
+    "experiment\\calibration_central_maximum\\results\\fit\\infill_modulus_mean_sd.pdf": "2f2173acd4833d043a9e50cb446e815875e20268accccd8a98d797d810f89d75",
+    "algorithm\\results\\dic_experiment\\central_maximum\\forward_calibrated\\run_metadata.json": "a092c7563ee2b62e85a345c1d853c19f1d76629d9966d8f30f932d93bd24e771",
+    "algorithm\\results\\dic_experiment\\central_maximum\\forward_calibrated\\nu_0.30\\fields.npz": "cf25350fa8d7cdc85ce5012cdbf851e41a7f1f944e64d215443e4dbc67e28601",
+    "algorithm\\results\\dic_experiment\\central_maximum\\forward_calibrated\\nu_0.30\\observation_1\\point_fields.csv": "8683a889371a2d1ce25eebecbb649e9215b07e7bdb131599ce5b951561250b7f"
+  },
+  "command": [
+    "algorithm/script/dic2d_02_plot_forward.py",
+    "--experimental-inputs",
+    "--input",
+    "algorithm\\results\\dic_experiment\\central_maximum\\prepared",
+    "--calibration",
+    "experiment\\calibration_central_maximum\\results\\fit\\group_summary.csv",
+    "--forward-source",
+    "algorithm\\results\\dic_experiment\\central_maximum\\forward_calibrated",
+    "--output",
+    "algorithm\\results\\dic_experiment\\central_maximum\\comparison\\figures"
+  ]
+}

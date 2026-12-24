@@ -1,0 +1,1222 @@
+{
+  "workflow": "dic_extensometer_comparison",
+  "status": "computed",
+  "roi_scope": "DIC subspan inside the 50 mm knife interval.",
+  "dic_gauge_basis": "Mean Y-DY separation between the first and last exported grid rows; actual point spacing not independently measured.",
+  "alignment": "Estimated camera offsets; signals are zeroed at the first machine reading.",
+  "rate_scope": "All DIC frames and full machine record; centered fit truncated at each record boundary.",
+  "panel_b_scope": "Mean strain zeroed at machine start; plotted against force increments in the common time interval.",
+  "cases": {
+    "highlowhigh_calibration_1": {
+      "inputs": {
+        "experiment\\dic\\central_minimum\\calibration_1\\force.xlsb": "09cb0e1c75d613da3b3549c5bc04727843dc20efd3c012666b0372b98e7ceecf",
+        "experiment\\dic\\central_minimum\\calibration_1\\disp.csv": "c7bd4e28c30e62e9101589a935d97ef93618165c12dfa154bfbd3688cca824bb",
+        "experiment\\dic\\central_minimum\\calibration_1\\stage_00000_comdata.csv": "20ccd67275f47b24b7e7b001b949da1168f76d6fc80834b1ca25d850be1fa584"
+      },
+      "reference_force_N": 197.79041,
+      "last_common_net_force_N": 401.96477999999996,
+      "machine_minus_camera_s": -2.45,
+      "common_duration_s": 19.64,
+      "dic_frame_count": 157,
+      "dic_time_s": [
+        -2.45,
+        28.75
+      ],
+      "machine_time_s": [
+        0.0,
+        19.64
+      ],
+      "dic_reference_span_mm": 39.85545454545454,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "printed",
+      "figure": "highlowhigh_calibration_1/loading_comparison"
+    },
+    "highlowhigh_calibration_2": {
+      "inputs": {
+        "experiment\\dic\\central_minimum\\calibration_2\\force.xlsb": "b9d99e1e8834100c26342a57f7c69a75f5466945cd5052c073a9386f0216f69b",
+        "experiment\\dic\\central_minimum\\calibration_2\\disp.csv": "cfbb25124d4d1ab72c96575084ad5a804dd71ae0257bebd14d8c72088660ba70",
+        "experiment\\dic\\central_minimum\\calibration_2\\stage_00000_comdata.csv": "a5f23b9731255dc2cda135dc949c90a0477b7c555282f8dd62a4ef33ac6e25d7"
+      },
+      "reference_force_N": 214.62399,
+      "last_common_net_force_N": 384.80643000000003,
+      "machine_minus_camera_s": -4.1,
+      "common_duration_s": 25.2,
+      "dic_frame_count": 207,
+      "dic_time_s": [
+        -4.1,
+        37.1
+      ],
+      "machine_time_s": [
+        0.0,
+        25.2
+      ],
+      "dic_reference_span_mm": 40.337545454545456,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "printed",
+      "figure": "highlowhigh_calibration_2/loading_comparison"
+    },
+    "sample2_calibration": {
+      "inputs": {
+        "experiment\\dic\\monotonic\\calibration\\force.xlsb": "741ed20cc4ef2350bbc1f94bfbf7c87b8751607a53f7ce8b331890e439e85c4c",
+        "experiment\\dic\\monotonic\\calibration\\disp.csv": "6867c9d6ac6c1f584092196b34c0aa945e6de36fd892e59ebd9cabc2553127c7",
+        "experiment\\dic\\monotonic\\calibration\\stage_00000_comdata.csv": "82a792c8965e429f099a6897ca8f050a35764c0ddf011da755800987984907d6"
+      },
+      "reference_force_N": 200.24879,
+      "last_common_net_force_N": 399.50077999999996,
+      "machine_minus_camera_s": -2.3,
+      "common_duration_s": 34.28,
+      "dic_frame_count": 203,
+      "dic_time_s": [
+        -2.3,
+        38.1
+      ],
+      "machine_time_s": [
+        0.0,
+        34.28
+      ],
+      "dic_reference_span_mm": 39.02132272727272,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "printed",
+      "figure": "sample2_calibration/loading_comparison"
+    },
+    "lowhighlow_calibration": {
+      "inputs": {
+        "experiment\\dic_1204\\lowhighlow\\calibration\\force.xlsb": "8aa784089ab8b2ee96b2b0588baab9127ece47a99540ea4e266baaa275028d6b",
+        "experiment\\dic_1204\\lowhighlow\\calibration\\disp.csv": "0f171eb297f86868692d43cdab62607757868bb3b8a4a05ff12f365b942c876b",
+        "experiment\\dic_1204\\lowhighlow\\calibration\\stage_00000_comdata.csv": "f544a802efc6f291e266fa32e1aec81478ef891c0232a9865de91209e7a5cd91"
+      },
+      "reference_force_N": 209.45599,
+      "last_common_net_force_N": 290.43042,
+      "machine_minus_camera_s": -2.54,
+      "common_duration_s": 30.94,
+      "dic_frame_count": 227,
+      "dic_time_s": [
+        -2.54,
+        42.660000000000004
+      ],
+      "machine_time_s": [
+        0.0,
+        30.94
+      ],
+      "dic_reference_span_mm": 38.17262380952381,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "printed",
+      "figure": "lowhighlow_calibration/loading_comparison"
+    },
+    "al_calibration_1": {
+      "inputs": {
+        "experiment\\dic_1204\\Al_calibration\\1\\force.xlsb": "37349c014d1f14b3ebb167fe2167f4d334d0f0fbcf3bbc678a26f15bbeba5756",
+        "experiment\\dic_1204\\Al_calibration\\1\\disp.csv": "1f737f51f75169da9bdad8c3d99b49c48d24fae23d096a2e08a789281202109d",
+        "experiment\\dic_1204\\Al_calibration\\1\\stage_00000_comdata.csv": "61147a18cc149bc8e8618977b2c3026a6a6e3ccd54b5d8e4d9e31cd8af0216d4"
+      },
+      "reference_force_N": 221.2728,
+      "last_common_net_force_N": 779.9184200000001,
+      "machine_minus_camera_s": -2.5,
+      "common_duration_s": 14.12,
+      "dic_frame_count": 116,
+      "dic_time_s": [
+        -2.5,
+        20.5
+      ],
+      "machine_time_s": [
+        0.0,
+        14.12
+      ],
+      "dic_reference_span_mm": 40.655,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "aluminum",
+      "figure": "al_calibration_1/loading_comparison"
+    },
+    "al_calibration_2": {
+      "inputs": {
+        "experiment\\dic_1204\\Al_calibration\\2\\force.xlsb": "59910130de097ebf2ba998cf0bb782557937bb9fd71b68ddca3ce3e119ea032a",
+        "experiment\\dic_1204\\Al_calibration\\2\\disp.csv": "86ceea7cba2ea305abc6d231e4d70d57c24ccbbd565d4790e44df14edabca0ce",
+        "experiment\\dic_1204\\Al_calibration\\2\\stage_00000_comdata.csv": "9e7199ee9758247948c3123cc2954f9229174fa91a912d12d2677844e09e977b"
+      },
+      "reference_force_N": 326.27679,
+      "last_common_net_force_N": 1474.7416400000002,
+      "machine_minus_camera_s": -2.2,
+      "common_duration_s": 25.26,
+      "dic_frame_count": 180,
+      "dic_time_s": [
+        -2.2,
+        33.599999999999994
+      ],
+      "machine_time_s": [
+        0.0,
+        25.26
+      ],
+      "dic_reference_span_mm": 37.34549545454546,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "aluminum",
+      "figure": "al_calibration_2/loading_comparison"
+    },
+    "al_calibration_3": {
+      "inputs": {
+        "experiment\\dic_1204\\Al_calibration\\3\\force.xlsb": "73af642a2d919e005b5ea94ccfd0bdabf321a05b04f7ce9cd5a6366ce7e247e7",
+        "experiment\\dic_1204\\Al_calibration\\3\\disp.csv": "94f437cabd41e49b613ffd1a6351770da597dbb57910f8fd0916166fc72f6cd1",
+        "experiment\\dic_1204\\Al_calibration\\3\\stage_00000_comdata.csv": "84adf694e34b0725be3edbf8d7e4e39debfbbdcd9bc857a90fea9b16f8a8e935"
+      },
+      "reference_force_N": 328.0368,
+      "last_common_net_force_N": 1472.2912,
+      "machine_minus_camera_s": -3.0,
+      "common_duration_s": 33.04,
+      "dic_frame_count": 224,
+      "dic_time_s": [
+        -3.0,
+        41.6
+      ],
+      "machine_time_s": [
+        0.0,
+        33.04
+      ],
+      "dic_reference_span_mm": 38.0925380952381,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "aluminum",
+      "figure": "al_calibration_3/loading_comparison"
+    },
+    "al_calibration_4": {
+      "inputs": {
+        "experiment\\dic_1204\\Al_calibration\\4\\force.xlsb": "e9cc241f34e31f4ff13cb34b9f2ea888a6f75fb24d3aacbc0df8841d4d783216",
+        "experiment\\dic_1204\\Al_calibration\\4\\disp.csv": "945a0c3069cbd2b173736d5bc17ad5583397242fc7ba3fc2689a02e977f14836",
+        "experiment\\dic_1204\\Al_calibration\\4\\stage_00000_comdata.csv": "0e1e58ffc387d7dc5f5dac20ac4410fdc86c322c6ccb1486115d54e8e54e6aff"
+      },
+      "reference_force_N": 304.2688,
+      "last_common_net_force_N": 1495.29675,
+      "machine_minus_camera_s": -2.3,
+      "common_duration_s": 25.48,
+      "dic_frame_count": 176,
+      "dic_time_s": [
+        -2.3,
+        32.7
+      ],
+      "machine_time_s": [
+        0.0,
+        25.48
+      ],
+      "dic_reference_span_mm": 36.709809523809525,
+      "extensometer_gauge_mm": 50.0,
+      "cohort": "aluminum",
+      "figure": "al_calibration_4/loading_comparison"
+    }
+  },
+  "dataset_id": "dic_r01_f480",
+  "run_id": null,
+  "configuration_sha256": "986ff82e2176e495cb2ff7bc3abf08ca111b6b1703aabd7f25ed40280f2fca26",
+  "data_catalog_sha256": "1d09c87d6c2f27955dd68b77f1301f4b3db60264968e22e3cb887c279ea27f67",
+  "acquisition_records": {
+    "experiment\\dic\\1\\force.xlsb": "3f0c3694d776ab0b940568293a2dece8827f63f6cff992d485e35051ee255026",
+    "experiment\\dic\\1\\disp.csv": "b55598c5590db4475c87275611083d37df1f7bfb1419a606ffb7d5d3f1f2c5b1"
+  },
+  "configuration": {
+    "PROJECT_ROOT": ".",
+    "ALGORITHM_ROOT": "algorithm",
+    "EXPERIMENT_ROOT": "experiment",
+    "RESULTS_ROOT": "algorithm\\results",
+    "DIC_EXTENSOMETER": {
+      "fps": 5.0,
+      "gauge_mm": 50.0,
+      "rate_window_s": 2.0,
+      "rate_step_s": 0.2,
+      "cases": {
+        "highlowhigh_calibration_1": [
+          "highlowhigh/calibration_1",
+          -2.45,
+          "printed"
+        ],
+        "highlowhigh_calibration_2": [
+          "highlowhigh/calibration_2",
+          -4.1,
+          "printed"
+        ],
+        "sample2_calibration": [
+          "sample2/calibration",
+          -2.3,
+          "printed"
+        ],
+        "lowhighlow_calibration": [
+          "lowhighlow/calibration",
+          -2.54,
+          "printed"
+        ],
+        "al_calibration_1": [
+          "Al_calibration/1",
+          -2.5,
+          "aluminum"
+        ],
+        "al_calibration_2": [
+          "Al_calibration/2",
+          -2.2,
+          "aluminum"
+        ],
+        "al_calibration_3": [
+          "Al_calibration/3",
+          -3.0,
+          "aluminum"
+        ],
+        "al_calibration_4": [
+          "Al_calibration/4",
+          -2.3,
+          "aluminum"
+        ]
+      }
+    },
+    "DATASET_ID": "dic_r01_f480",
+    "DATASET_NAME": "acquisition_1_load_480N",
+    "CASE_ID": "dic_r01_f480",
+    "DIC_DIRECTORY": "experiment\\dic\\1\\480N",
+    "FRAME_RANGE": [
+      813,
+      827
+    ],
+    "FORCE_FILE": "experiment\\dic\\1\\force.xlsb",
+    "TIMING_FILE": "experiment\\dic\\1\\disp.csv",
+    "PLATFORMS": {
+      "observation_1": {
+        "folder": "experiment\\dic\\1\\480N",
+        "stages": [
+          813,
+          827
+        ],
+        "run": 1,
+        "setting_N": 480,
+        "force_N": 393.58,
+        "force_note": "Nominal hold 480 N minus reference force 86.42 N; hold and image-force alignment assumed."
+      }
+    },
+    "FIT_CASES": [
+      "observation_1"
+    ],
+    "PREDICT_CASES": [],
+    "INPUTS_CONFIGURED": true,
+    "DATA_MODE": "dic",
+    "DATA_PROVENANCE": "experimental_dic",
+    "DIC_UNIT": "mm",
+    "DIC_COORDINATE_STATE": "deformed",
+    "DISPLACEMENT_REFERENCE": "initial_reference_image",
+    "FORCE_REFERENCE": "force_increment_from_record_start",
+    "FORCE_REFERENCE_NOTE": "393.58 N increment uses the recorded nominal hold and reference-force assumptions.",
+    "FORCE_ASSUMED": true,
+    "FORCE_PAIRING_CSV": "experiment\\dic\\1\\force_pairing.csv",
+    "DOMAIN_SOURCE": "dic_reference_bounds",
+    "GEO_L": 106.431375583,
+    "GEO_H": 18.6933294263,
+    "THICKNESS": 3.2,
+    "LOAD_SECTION_WIDTH": 18.6933294263,
+    "LOAD_SECTION_WIDTH_SOURCE": "dic_reference_bounds",
+    "INTERNAL_SIDE_BOUNDARY": "traction_free_approximation",
+    "REGISTRATION": {
+      "mode": "assumed_center",
+      "matrix": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "cloud_center_fem_mm": [
+        53.2156877915,
+        9.34666471315
+      ],
+      "note": "Reference coordinates X-DX,Y-DY; shared axis exchange and translation. ROI center corresponds to manufacturing center."
+    },
+    "MESH_SOURCE": "configured_grid",
+    "NEL_X": 121,
+    "NEL_Y": 19,
+    "PRIMARY_NU": 0.3,
+    "NU_VALUES": [
+      0.3
+    ],
+    "DISPLACEMENT_COMPONENT_WEIGHTS": [
+      1.0,
+      1.0
+    ],
+    "OUTSIDE_POINT_POLICY": "reject",
+    "REGULARIZATION_MODE": "gradient",
+    "GAMMA_SCAN_POINTS": 50,
+    "GAMMA_CANDIDATES": [
+      1e-12,
+      1.4563484775012444e-12,
+      2.1209508879201927e-12,
+      3.088843596477485e-12,
+      4.498432668969453e-12,
+      6.551285568595496e-12,
+      9.540954763499924e-12,
+      1.389495494373136e-11,
+      2.0235896477251556e-11,
+      2.94705170255181e-11,
+      4.2919342601287785e-11,
+      6.250551925273977e-11,
+      9.102981779915227e-11,
+      1.3257113655901109e-10,
+      1.9306977288832457e-10,
+      2.811768697974225e-10,
+      4.0949150623804193e-10,
+      5.963623316594636e-10,
+      8.68511373751352e-10,
+      1.2648552168552958e-09,
+      1.8420699693267164e-09,
+      2.6826957952797275e-09,
+      3.906939937054621e-09,
+      5.689866029018281e-09,
+      8.28642772854686e-09,
+      1.206792640639329e-08,
+      1.7575106248547893e-08,
+      2.5595479226995333e-08,
+      3.7275937203149377e-08,
+      5.4286754393238595e-08,
+      7.906043210907685e-08,
+      1.1513953993264457e-07,
+      1.6768329368110066e-07,
+      2.4420530945486497e-07,
+      3.5564803062231287e-07,
+      5.179474679231202e-07,
+      7.543120063354607e-07,
+      1.0985411419875572e-06,
+      1.5998587196060574e-06,
+      2.329951810515367e-06,
+      3.3932217718953226e-06,
+      4.9417133613238285e-06,
+      7.196856730011514e-06,
+      1.0481131341546853e-05,
+      1.5264179671752304e-05,
+      2.222996482526191e-05,
+      3.23745754281764e-05,
+      4.71486636345739e-05,
+      6.866488450042999e-05,
+      0.0001
+    ],
+    "DIC_GAMMA_CANDIDATES_BY_ACQUISITION": {
+      "highlowhigh": [
+        5e-10,
+        5.492705709937786e-10,
+        6.033963203196632e-10,
+        6.628556827950553e-10,
+        7.281742387506221e-10,
+        7.999293598030285e-10,
+        8.787553124273946e-10,
+        9.653488644416266e-10,
+        1.0604754439600962e-09,
+        1.1649759052576857e-09,
+        1.2797739613497665e-09,
+        1.4058843489871124e-09,
+        1.5444217982387423e-09,
+        1.6966108859476645e-09,
+        1.863796860157469e-09,
+        2.0474575311902093e-09,
+        2.249216334484726e-09,
+        2.4708566806619186e-09,
+        2.7143377196619294e-09,
+        2.981811658297318e-09,
+        3.275642784297747e-09,
+        3.598428365005764e-09,
+        3.95302160545385e-09,
+        4.342556868756759e-09,
+        4.770477381749961e-09,
+        5.240565670773436e-09,
+        5.75697699663224e-09,
+        6.324276084276478e-09,
+        6.947477471865679e-09,
+        7.632089835876182e-09,
+        8.384164684055049e-09,
+        9.210349846633581e-09,
+        1.0117948238625776e-08,
+        1.1114982412630977e-08,
+        1.2210265472743247e-08,
+        1.3413478976398634e-08,
+        1.4735258512759046e-08,
+        1.6187287714088198e-08,
+        1.778240153111564e-08,
+        1.9534699685273063e-08,
+        2.1459671300643888e-08,
+        2.3574331817286946e-08,
+        2.589737339615606e-08,
+        2.844933014509146e-08,
+        3.1252759626369874e-08,
+        3.433244225021499e-08,
+        3.7715600316773034e-08,
+        4.1432138642734206e-08,
+        4.5514908899576126e-08,
+        5e-08
+      ],
+      "highlowhigh_light": [
+        5e-10,
+        5.492705709937786e-10,
+        6.033963203196632e-10,
+        6.628556827950553e-10,
+        7.281742387506221e-10,
+        7.999293598030285e-10,
+        8.787553124273946e-10,
+        9.653488644416266e-10,
+        1.0604754439600962e-09,
+        1.1649759052576857e-09,
+        1.2797739613497665e-09,
+        1.4058843489871124e-09,
+        1.5444217982387423e-09,
+        1.6966108859476645e-09,
+        1.863796860157469e-09,
+        2.0474575311902093e-09,
+        2.249216334484726e-09,
+        2.4708566806619186e-09,
+        2.7143377196619294e-09,
+        2.981811658297318e-09,
+        3.275642784297747e-09,
+        3.598428365005764e-09,
+        3.95302160545385e-09,
+        4.342556868756759e-09,
+        4.770477381749961e-09,
+        5.240565670773436e-09,
+        5.75697699663224e-09,
+        6.324276084276478e-09,
+        6.947477471865679e-09,
+        7.632089835876182e-09,
+        8.384164684055049e-09,
+        9.210349846633581e-09,
+        1.0117948238625776e-08,
+        1.1114982412630977e-08,
+        1.2210265472743247e-08,
+        1.3413478976398634e-08,
+        1.4735258512759046e-08,
+        1.6187287714088198e-08,
+        1.778240153111564e-08,
+        1.9534699685273063e-08,
+        2.1459671300643888e-08,
+        2.3574331817286946e-08,
+        2.589737339615606e-08,
+        2.844933014509146e-08,
+        3.1252759626369874e-08,
+        3.433244225021499e-08,
+        3.7715600316773034e-08,
+        4.1432138642734206e-08,
+        4.5514908899576126e-08,
+        5e-08
+      ],
+      "highlowhigh_light_2": [
+        5e-10,
+        5.492705709937786e-10,
+        6.033963203196632e-10,
+        6.628556827950553e-10,
+        7.281742387506221e-10,
+        7.999293598030285e-10,
+        8.787553124273946e-10,
+        9.653488644416266e-10,
+        1.0604754439600962e-09,
+        1.1649759052576857e-09,
+        1.2797739613497665e-09,
+        1.4058843489871124e-09,
+        1.5444217982387423e-09,
+        1.6966108859476645e-09,
+        1.863796860157469e-09,
+        2.0474575311902093e-09,
+        2.249216334484726e-09,
+        2.4708566806619186e-09,
+        2.7143377196619294e-09,
+        2.981811658297318e-09,
+        3.275642784297747e-09,
+        3.598428365005764e-09,
+        3.95302160545385e-09,
+        4.342556868756759e-09,
+        4.770477381749961e-09,
+        5.240565670773436e-09,
+        5.75697699663224e-09,
+        6.324276084276478e-09,
+        6.947477471865679e-09,
+        7.632089835876182e-09,
+        8.384164684055049e-09,
+        9.210349846633581e-09,
+        1.0117948238625776e-08,
+        1.1114982412630977e-08,
+        1.2210265472743247e-08,
+        1.3413478976398634e-08,
+        1.4735258512759046e-08,
+        1.6187287714088198e-08,
+        1.778240153111564e-08,
+        1.9534699685273063e-08,
+        2.1459671300643888e-08,
+        2.3574331817286946e-08,
+        2.589737339615606e-08,
+        2.844933014509146e-08,
+        3.1252759626369874e-08,
+        3.433244225021499e-08,
+        3.7715600316773034e-08,
+        4.1432138642734206e-08,
+        4.5514908899576126e-08,
+        5e-08
+      ]
+    },
+    "MAX_ITER": 1500,
+    "MAX_FUN": 12000,
+    "FTOL": 1e-12,
+    "GTOL": 1e-08,
+    "BAR1D_ELEMENTS": 50,
+    "BAR1D_REMOVE_ROTATION": true,
+    "BAR1D_OBSERVATION_MODE": "fullpoint",
+    "BAR1D_GAMMA_CANDIDATES": [
+      1e-12,
+      1.4563484775012444e-12,
+      2.1209508879201927e-12,
+      3.088843596477485e-12,
+      4.498432668969453e-12,
+      6.551285568595496e-12,
+      9.540954763499924e-12,
+      1.389495494373136e-11,
+      2.0235896477251556e-11,
+      2.94705170255181e-11,
+      4.2919342601287785e-11,
+      6.250551925273977e-11,
+      9.102981779915227e-11,
+      1.3257113655901109e-10,
+      1.9306977288832457e-10,
+      2.811768697974225e-10,
+      4.0949150623804193e-10,
+      5.963623316594636e-10,
+      8.68511373751352e-10,
+      1.2648552168552958e-09,
+      1.8420699693267164e-09,
+      2.6826957952797275e-09,
+      3.906939937054621e-09,
+      5.689866029018281e-09,
+      8.28642772854686e-09,
+      1.206792640639329e-08,
+      1.7575106248547893e-08,
+      2.5595479226995333e-08,
+      3.7275937203149377e-08,
+      5.4286754393238595e-08,
+      7.906043210907685e-08,
+      1.1513953993264457e-07,
+      1.6768329368110066e-07,
+      2.4420530945486497e-07,
+      3.5564803062231287e-07,
+      5.179474679231202e-07,
+      7.543120063354607e-07,
+      1.0985411419875572e-06,
+      1.5998587196060574e-06,
+      2.329951810515367e-06,
+      3.3932217718953226e-06,
+      4.9417133613238285e-06,
+      7.196856730011514e-06,
+      1.0481131341546853e-05,
+      1.5264179671752304e-05,
+      2.222996482526191e-05,
+      3.23745754281764e-05,
+      4.71486636345739e-05,
+      6.866488450042999e-05,
+      0.0001
+    ],
+    "BAR1D_CALIBRATION_OVERLAY": null,
+    "CALIBRATION_ID": "calibration_1023",
+    "CALIBRATION_ROOT": "experiment\\calibration",
+    "CALIBRATION_INPUT_MODE": "folders",
+    "CALIBRATION_GEOMETRY": "experiment\\calibration_monotonic\\geometry.xlsx",
+    "CALIBRATION_MANIFEST": "experiment\\calibration_monotonic\\specimens.csv",
+    "CALIBRATION_OUTPUT": "experiment\\calibration_monotonic\\results",
+    "CALIBRATION_CSV": "experiment\\calibration_monotonic\\results\\fit\\group_summary.csv",
+    "CALIBRATION_BATCH": "1023",
+    "CALIBRATION_METHOD": "individual_window_joint_3pct_monotone",
+    "CALIBRATION_COMPARISON_ENABLED": false,
+    "CALIBRATION_BASELINE_POINTS": 10,
+    "CALIBRATION_MAX_DEVIATION": 0.03,
+    "CALIBRATION_TIME_LIMIT": 40.0,
+    "CALIBRATION_SETTINGS": {
+      "search_start_fraction": 0.05,
+      "search_end_fraction": 0.8,
+      "grid_step_fraction": 0.025,
+      "minimum_width_fraction": 0.1,
+      "minimum_points": 60,
+      "minimum_r2": 0.995,
+      "maximum_half_slope_difference": 0.05,
+      "minimum_positive_strain_steps": 0.9
+    },
+    "CALIBRATION_TREND_METHOD": "natural_cubic",
+    "MATERIAL_X_SIGN": -1,
+    "REGION_INFILL_PERCENT": [],
+    "REGION_BOUNDARIES_X": [],
+    "REGION_BOUNDARIES_CENTERED_X": [],
+    "REGION_BOUNDARIES_MANUFACTURING_X": [
+      -40.0,
+      -24.0,
+      -8.0,
+      8.0,
+      24.0,
+      40.0
+    ],
+    "SPECIMEN_GEOMETRY": {
+      "total_length": 220.0,
+      "grip_width": 40.0,
+      "gauge_width": 20.0,
+      "parallel_length": 150.0,
+      "grip_length": 25.0,
+      "thickness": 3.2
+    },
+    "SPECIMEN_INFILL_PERCENT": [
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "SPECIMEN_REGION_LENGTHS_MM": [
+      35.0,
+      16.0,
+      16.0,
+      16.0,
+      16.0,
+      16.0,
+      35.0
+    ],
+    "SPECIMEN_MODIFIER_OVERLAP_MM": 0.1,
+    "SPECIMEN_ROI_SCHEMATIC_MM": [
+      -56.0,
+      56.0,
+      -11.0,
+      11.0
+    ],
+    "NETWORK": {
+      "config_type": "mix",
+      "filters_list": [
+        2,
+        32,
+        64,
+        128
+      ],
+      "kernel_size": 3,
+      "use_batch_norm": true
+    },
+    "NETWORK_MESH": {
+      "density_x": 1.0,
+      "density_y": 1.0,
+      "min_nodes": 20,
+      "pooling_stages": 2
+    },
+    "RANDOM_SEED": 20261109,
+    "DATASET_GENERATION": {
+      "output_root": "algorithm\\data",
+      "source_count": 20000,
+      "mixed_count": 20000,
+      "seed": 20261113,
+      "family_ratios": {
+        "exp": 0.6,
+        "bil": 0.1,
+        "grf": 0.3
+      },
+      "split_ratios": {
+        "train": 0.7,
+        "val": 0.2,
+        "test": 0.1
+      },
+      "aspect_ratio": [
+        4.0,
+        8.0
+      ],
+      "thickness_mm": 3.2,
+      "nu": 0.3,
+      "reference_force_N": 1.0,
+      "max_principal_strain": 0.008,
+      "grf_relative_length": [
+        0.8,
+        1.2
+      ],
+      "grf_sigma_g": 1.0,
+      "max_attempts": 25,
+      "storage_dtype": "float32",
+      "batch_size": 16,
+      "physics_cache_rtol": 0.001,
+      "normalization_length_mm": 100.0,
+      "normalization_force_N": 300.0,
+      "groups": [
+        {
+          "name": "g1",
+          "width_mm": [
+            16.0,
+            19.0
+          ],
+          "fraction": 0.375,
+          "materials": {
+            "exp": {
+              "gradient": [
+                -0.45,
+                0.45
+              ],
+              "modulus_MPa": [
+                800.0,
+                2200.0
+              ],
+              "force_N": [
+                100.0,
+                300.0
+              ]
+            },
+            "bil": {
+              "gradient": [
+                -0.25,
+                0.6
+              ],
+              "modulus_MPa": [
+                1200.0,
+                3000.0
+              ],
+              "force_N": [
+                200.0,
+                400.0
+              ]
+            },
+            "grf": {
+              "modulus_MPa": [
+                1800.0,
+                3500.0
+              ],
+              "force_N": [
+                150.0,
+                500.0
+              ]
+            }
+          }
+        },
+        {
+          "name": "g2",
+          "width_mm": [
+            19.0,
+            23.0
+          ],
+          "fraction": 0.5,
+          "materials": {
+            "exp": {
+              "gradient": [
+                -0.4,
+                0.4
+              ],
+              "modulus_MPa": [
+                1200.0,
+                3000.0
+              ],
+              "force_N": [
+                150.0,
+                500.0
+              ]
+            },
+            "bil": {
+              "gradient": [
+                -0.15,
+                0.4
+              ],
+              "modulus_MPa": [
+                1800.0,
+                3500.0
+              ],
+              "force_N": [
+                100.0,
+                300.0
+              ]
+            },
+            "grf": {
+              "modulus_MPa": [
+                800.0,
+                2200.0
+              ],
+              "force_N": [
+                200.0,
+                400.0
+              ]
+            }
+          }
+        },
+        {
+          "name": "g3",
+          "width_mm": [
+            23.0,
+            24.0
+          ],
+          "fraction": 0.125,
+          "materials": {
+            "exp": {
+              "gradient": [
+                -0.3,
+                0.3
+              ],
+              "modulus_MPa": [
+                1800.0,
+                3500.0
+              ],
+              "force_N": [
+                200.0,
+                400.0
+              ]
+            },
+            "bil": {
+              "gradient": [
+                -0.25,
+                0.75
+              ],
+              "modulus_MPa": [
+                800.0,
+                2200.0
+              ],
+              "force_N": [
+                150.0,
+                500.0
+              ]
+            },
+            "grf": {
+              "modulus_MPa": [
+                1200.0,
+                3000.0
+              ],
+              "force_N": [
+                100.0,
+                300.0
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "NETWORK_DATA": {
+      "dataset_root": "algorithm\\data",
+      "batch_size": 16,
+      "seed": 20261109,
+      "num_workers": 0,
+      "pin_memory": false,
+      "verify_hashes": true,
+      "tensor_dtype": "float32",
+      "physics_cache_size": 4,
+      "noise_percent": 0.0,
+      "train_noise_levels": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0
+      ],
+      "loading_mode": "resident"
+    },
+    "NETWORK_TRAIN": {
+      "device": "auto",
+      "method": "MSE",
+      "modulus_scale": "apparent",
+      "min_axial_strain": 1e-06,
+      "displacement_correction": false,
+      "axial_first_pool": false,
+      "axial_second_pool": false,
+      "physics_weight": 1.0,
+      "physics_gradient": "explicit",
+      "learning_rate": 0.0003,
+      "epochs": 2000,
+      "lr_patience": 10,
+      "stop_patience": 25,
+      "gradient_clip": 1.0,
+      "cpu_threads": 1,
+      "output": "algorithm\\results\\network_training\\equiv_noisy"
+    },
+    "NETWORK_EVALUATION": {
+      "split": "test",
+      "checkpoints": {},
+      "noise_levels": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0
+      ],
+      "seed": 20261109,
+      "sample_ids": [],
+      "field_sample_ids": [],
+      "forward_check": false,
+      "warmup": 1,
+      "include_apparent_reference": false,
+      "include_adjoint": false,
+      "adjoint_gamma": null,
+      "adjoint_gamma_source": "",
+      "adjoint_max_iter": 500,
+      "adjoint_max_fun": 5000,
+      "adjoint_ftol": 1e-12,
+      "adjoint_gtol": 1e-08,
+      "output": "algorithm\\results\\network_evaluation\\mse_test"
+    },
+    "NETWORK_EXPERIMENT": {
+      "prepared": null,
+      "checkpoint": null,
+      "observation": "observation_1",
+      "training_manifest": null,
+      "output": null,
+      "forward_check": true,
+      "adjoint": null,
+      "matched_adjoint": false,
+      "adjoint_gamma": null,
+      "adjoint_gamma_source": "",
+      "adjoint_max_iter": 500,
+      "adjoint_max_fun": 5000,
+      "adjoint_ftol": 1e-12,
+      "adjoint_gtol": 1e-08,
+      "warmup": 1
+    },
+    "FIGURE_DPI": 1200,
+    "FIGURE_FORMATS": [
+      "png",
+      "pdf"
+    ],
+    "FIELD_COLORMAPS": {
+      "value": "viridis",
+      "absolute_error": "Blues",
+      "signed_residual": "RdBu_r"
+    },
+    "FIELD_COLORBAR": {
+      "fraction": 0.046,
+      "pad": 0.02,
+      "tick_count": 5,
+      "width": 0.046,
+      "gap": 0.02
+    },
+    "FIGURE_STYLE": {
+      "font.serif": [
+        "Times New Roman",
+        "STIXGeneral",
+        "DejaVu Serif"
+      ],
+      "mathtext.cal": "cmsy10",
+      "font.size": 10,
+      "axes.labelsize": 10,
+      "axes.titlesize": 11,
+      "xtick.labelsize": 9,
+      "ytick.labelsize": 9,
+      "legend.fontsize": 8
+    },
+    "NETWORK_PLOT_STYLE": {
+      "axes.labelsize": 17,
+      "axes.titlesize": 20,
+      "xtick.labelsize": 15,
+      "ytick.labelsize": 15,
+      "legend.fontsize": 11
+    },
+    "NETWORK_ECDF_TICKS_PERCENT": [
+      0,
+      5,
+      10,
+      15,
+      20
+    ],
+    "METHOD_COLORS": {
+      "A": "#284B63",
+      "reference": "#777777"
+    },
+    "NETWORK_COMPARISON_STYLES": {
+      "MSE": {
+        "label": "MSE",
+        "color": "#E41A1C",
+        "linestyle": "-",
+        "marker": "o"
+      },
+      "Apparent Modulus": {
+        "label": "Constant Eapp",
+        "color": "#555555",
+        "linestyle": "--",
+        "marker": "x"
+      },
+      "A": {
+        "label": "2D Adjoint",
+        "color": "#284B63",
+        "linestyle": "-."
+      }
+    },
+    "DIMENSION_COLORS": {
+      "bar1d": "#E41A1C",
+      "plane2d": "#377EB8"
+    },
+    "EXPERIMENT_COMPARISON_STYLES": {
+      "reference_linestyles": {
+        "calibration": "-",
+        "continuous": "-."
+      },
+      "reference_linewidths": {
+        "calibration": 2.0,
+        "continuous": 1.3
+      },
+      "regional_legend_handlelength": 2.8,
+      "regional_legend_anchor": [
+        0.0,
+        1.0
+      ],
+      "regional_legend_columns": 1,
+      "bar1d": {
+        "ls": "--",
+        "linewidth": 1.5,
+        "zorder": 3
+      },
+      "plane2d": {
+        "ls": "-",
+        "linewidth": 1.5,
+        "zorder": 2.5
+      },
+      "calibration": {
+        "color": "#4DAF4A",
+        "ls": "-",
+        "linewidth": 1.5,
+        "zorder": 2
+      },
+      "continuous": {
+        "color": "#7F3C8D",
+        "ls": "-.",
+        "linewidth": 1.1,
+        "zorder": 1
+      },
+      "dic": {
+        "color": "#4DAF4A",
+        "ls": "-",
+        "linewidth": 1.1,
+        "marker": "o",
+        "markersize": 2.8,
+        "markeredgewidth": 0.8,
+        "markerfacecolor": "white",
+        "zorder": 4
+      }
+    },
+    "EXPERIMENT_FIGURE_CANVAS": {
+      "inputs_pt": [
+        644,
+        504
+      ],
+      "inputs_specimen_height_pt": 220,
+      "inputs_calibration_width_fraction": 0.46,
+      "forward_width_in": 8.0,
+      "forward_row_height_in": 1.0,
+      "forward_margin_in": 0.5,
+      "residual_in": [
+        5.2,
+        3.75
+      ],
+      "asm_in": [
+        8.0,
+        2.95
+      ],
+      "comparison_experiment_in": [
+        9.0,
+        6.0
+      ],
+      "comparison_column_in": 2.75,
+      "comparison_extra_width_in": 0.75,
+      "comparison_width_limits_in": [
+        6.75,
+        15.5
+      ],
+      "comparison_row_in": [
+        0.92,
+        1.0
+      ],
+      "comparison_margin_in": [
+        0.48,
+        0.5
+      ]
+    },
+    "EXPERIMENT_COMPARISON_LABELS": {
+      "dic": "DIC Measurement",
+      "bar1d_inversion": "1D Bar Inversion",
+      "plane2d_inversion": "ASM Calibration",
+      "bar1d_prediction": "1D Bar Prediction",
+      "plane2d_prediction": "ASM Prediction",
+      "calibration": "Layerwise Calibration",
+      "continuous": "Gradient Reference"
+    },
+    "CALIBRATION_PLOT_COLORS": {
+      "specimens": "#56B4E9",
+      "mean": "#377EB8",
+      "trend": "#FF7F00",
+      "fit": "#377EB8"
+    },
+    "SPECIMEN_REGION_COLORS": [
+      "#66629A",
+      "#5B7BA1",
+      "#5192A2",
+      "#49A79F",
+      "#52BD96",
+      "#7AD07F",
+      "#B1DE5C"
+    ],
+    "OUTPUT_WORKFLOW_NAMES": {
+      "dic2d": "dic_experiment",
+      "geometry": "specimen_figures",
+      "inventory": "data_inventory"
+    },
+    "CASE_OUTPUT": "algorithm\\results\\dic2d\\dic_r01_f480",
+    "RUN_NAME": "dic_r01_f480"
+  },
+  "environment": {
+    "python": "3.13.2 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:49:14) [MSC v.1929 64 bit (AMD64)]",
+    "executable": "python",
+    "numpy": "2.4.0",
+    "scipy": "1.17.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "git_revision": null,
+    "git_dirty": null,
+    "command": [
+      "algorithm/script/dic2d_01_plot_inputs.py",
+      "--extensometer-calibration",
+      "--output",
+      "algorithm/results/dic_experiment/extensometer_comparison_run02"
+    ]
+  },
+  "source_sha256": {
+    "config.py": "a445f963eecceb7cb406ecdbd1633bfb9908ff06e9a6edd129838dd642c068ec",
+    "fgm_asm\\__init__.py": "eea06c1e7cf5ffe79e033adf820c112401b646430f4bcf3655fbdc13862c9c34",
+    "fgm_asm\\bar1d.py": "11ace48a6d39984078f61e65772b828fb309e198a98e5044d5f68abee752c9f9",
+    "fgm_asm\\fem_forward.py": "d5ec14e5171637cf255fc46ba1cb32ccacbcbb6df2a54baddc48f0960c232ee6",
+    "fgm_asm\\grf.py": "671d67f4828f2fe3cc9cea642cf07904fe93e26d02d5091401f20b5785e305e0",
+    "fgm_asm\\inverse_solver.py": "2c0f7ffbcbae668141bc7ad6b8f3d72af2b0e0454924594743532e95b889f738",
+    "fgm_asm\\l_curve.py": "74e0f900cf12de52c8ed86ccfd12dd0aa484968a36a1dce9eb006e4308c82788",
+    "fgm_asm\\load_case.py": "d8dbb239fc8be65b0667164eea046907f10e394de5b266e94c17894636a4be23",
+    "fgm_asm\\material.py": "d16e15bd1202fd206e0a74e7ff357d315db547e163289d305356f5df34b08b75",
+    "fgm_asm\\mesh.py": "c3c417b9d542b5747de90f80dbcd21a70c9974b0f544e44711d3c4961e53fce9",
+    "fgm_asm\\observation.py": "dc82b0a2b3041d6808d87907059e7b57dfce4201fafcd79d6a984a17fc448e1a",
+    "fgm_asm\\regularization.py": "655b58cb8ff1c8c574574cfc6224e4efdae452647b3eda06fb2071391b8ca6ca",
+    "fgm_asm\\research.py": "60f99db5b38a9407bbe0be156b3d24ad13ac0328c8d385ce57c85bd72676a6f4",
+    "geometry\\__init__.py": "867513fd454bc7466c7038f7e65877ff34045b62e22f6c6bf303fd57f1ff2531",
+    "geometry\\plot_specimen.py": "b6ffc7b37f4e57cfe121fdae53c3b6e1ff54c84f896872c957a585c42a282e09",
+    "geometry\\specimen.py": "db232bcb5a27888ab20c6f03898707879a725a4f99fdc455de204d47c5b50caf",
+    "geometry\\stl_builders.py": "4f25095b8e84f7f3279a407519642344af07fdccdc4d38e21f8b00c4b866d8e9",
+    "igfe_unet\\architectures\\losses.py": "b3abc0843660461265b885d49570b3c33562fff5cdde99b0420259bdfc8b6ea8",
+    "igfe_unet\\architectures\\unet.py": "96a277fd65fb17f345a60368db6acc0e25d2813aabb5781863c129b69c93a4ac",
+    "igfe_unet\\model\\test.py": "350c57032347a4980ac10ee36de605b154921c5449519fc09364287c4ec5d593",
+    "igfe_unet\\model\\train.py": "072318296b4c11e72763317c6788330fb2c3ac39e8985ab30e2479d06bf9ecb8",
+    "igfe_unet\\utils\\utils_data.py": "7a97130852549c9f8f21642250f71e535624e09d74815768dbff0b1a2e3913d4",
+    "igfe_unet\\utils\\utils_process.py": "64f5425726813d33642d0f9b714f48c3dee237a4915113c5c4aa78415bfb9b47",
+    "igfe_unet\\utils\\utils_test.py": "0627194c20e613e2cf3b6f74669ff0e7f35a60b35c58fa5f46ca96d09962a32f",
+    "igfe_unet\\utils\\utils_training.py": "26cd2d3a0ff3cdf394d04f37f656e0ee70507865284dab0f3b9e08f992bc6346",
+    "lib\\__init__.py": "cee96f9d84d28c0a84b710640de16b3544a2187987c25735016fc188df7db10e",
+    "lib\\bar1d_workflow.py": "084ddb1d196e7da4782507580eb2c4f3b012a5914e7542954d7dfca3761913d0",
+    "lib\\calibration_analysis.py": "8068d0844b04b49d0be6ac5622d622cee6ec640de5b533cbf8620f1ffd169c6e",
+    "lib\\calibration_reference.py": "3d61085297a5f78171589704aca740ffebc019fea59e58f9670b4126a296cb6d",
+    "lib\\calibration_workflow.py": "fca1ba0b53d6781c799b2c872950d88735bca1b186f52fd6d9610165d622d7af",
+    "lib\\config_utils.py": "425fab54f6dcaf9823e6c65c8eeaedbe3fe942d5b2f49fa4b7aef7fc6ba38ceb",
+    "lib\\dic_case_workflow.py": "6cc0a3fb201203837e4d55f05637f664c72cefd59dffb184b97f95ce6863b231",
+    "lib\\dic_preprocessing.py": "86708f90e8cfe0cd3883d404cdd8239be912cfec95edd70f6a7cd887d3d9974f",
+    "lib\\experiment_data.py": "5be4836082807c50cea74b0c259fb34db7eca45d283d46ada92d8a4197467cfe",
+    "lib\\io_utils.py": "6e1f93b574826d69bd342acab1cfa92ca339315be4a1522d533999952163a62d",
+    "lib\\material_regions.py": "247cfaab65ea084d04175466c37a6241018586a67b0d3b20111fa81aed0b2e7c",
+    "lib\\results_io.py": "037b7d5e0c841a9daf1271f617401db6ca472ba0170cf0212d039c49a8c0868e",
+    "lib\\run_layout.py": "da7b936be15a8add451f0c3c77ca2edf90b75596be042bb40c90b72aea1d4644",
+    "lib\\tensile_calibration.py": "75da43e119a2aea383252dc0c774f2c0cbc45fe214e56fc22dae5d3c24910c5f",
+    "script\\__init__.py": "60b6c4895e184cc01cb63d8541fefdbf34d97e84464799ecbd9c96bb3d3f6c9c",
+    "script\\_bootstrap.py": "6b5411696b0ac51cccf9ada8ffdc38ace9db1b0b039ac08c95c2b6eb2d6ab688",
+    "script\\bar1d_displacement_01_inverse.py": "2919de73466db612987dd09d68239e8e4485a9400b88509b7858e6062c96e547",
+    "script\\bar1d_displacement_01_plot_inverse.py": "fdcf75acee89c2ac0f2bff5caa6ca1f26f4c88cfa5b81f5cc817cfcf2f9d18f7",
+    "script\\dic2d_01_plot_inputs.py": "707630082a22209e091cce992622240cc9940a8bf0275f8b9ad937f5919e8e8d",
+    "script\\dic2d_01_prepare.py": "0a0c35b2ebb05718904d092d8dce5eea6ec2b5bfc70dba51354713d64bed0b5d",
+    "script\\dic2d_02_forward_calibrated.py": "bad5cf343b77a87c5752c137f4ec7e741105bc0444a4c5c56c3ac41b83762fe1",
+    "script\\dic2d_02_plot_forward.py": "6ca3c5865bf9c4bcae670b282743e752292a78005b85308ed2ee0bcb095d3546",
+    "script\\dic2d_adjoint_inverse.py": "4f33eb46819222d3e2485d2b101f38227f301c0c6a59812198fc3529b3f4ac5e",
+    "script\\dic2d_03_plot_inverse.py": "2c867c55d72ae6a8c80cd8ae8cee3225094898689013b39d0f992b37a87e90c0",
+    "script\\dic2d_04_compare.py": "fea282c5f927f19b2bfd1480f192462b9287912e14993216b1dbef1a16a13c4a",
+    "script\\dic2d_04_plot_comparison.py": "4a3127a5c93c623217dbdedf6812ffb28f1c32d7cd65b5f0d4ce183479bbc8ca",
+    "script\\geometry_01_generate.py": "c6b8dcc454635a80badfe12b7c3212f32c859c068f5cf03d736194eadeec98b0",
+    "script\\geometry_02_plot.py": "cc8e5af878f0909a2d022074b33915ebe3e5a7fb5941587f6e859bc8f2e97e6e",
+    "script\\material_01_fit.py": "2dbf80a1ee6f2cb943577f7d05655d9d36db3a9d3e9f5181e0fe7521890404a8",
+    "script\\material_01_plot.py": "4cb259ba5ce0fd62188acedb2fe82a06feef79da6bec1a6ad48677b83099bfd8",
+    "script\\network_01_generate_data.py": "a8d75f0edeeac6e14d4bfe7f112dcc2f75253b0ed34cf7038849121418fc4d6b",
+    "script\\network_02_predict_dic.py": "c4aecd0fe943e15a1ab4bbbb2fe06e81079c8109301dab6edc390d60794297d3"
+  }
+}

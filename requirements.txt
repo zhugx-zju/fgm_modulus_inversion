@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+pyxlsb
+openpyxl
+pypdf
+pypdfium2
+torch

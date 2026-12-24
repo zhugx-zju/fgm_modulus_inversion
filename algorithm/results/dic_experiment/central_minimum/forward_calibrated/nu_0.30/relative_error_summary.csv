@@ -1,0 +1,3 @@
+case,role,model,component,dic_deformation_rms_mm,relative_defined,relative_weighted_rms_percent,absolute_relative_p95_percent
+observation_1,fit,forward,ux,0.1075576356422673,True,10.845075380191187,15.246453213120663
+observation_1,fit,forward,uy,0.006931591129230266,True,61.67924176224175,113.45942929806846

@@ -1,0 +1,554 @@
+{
+  "status": "completed",
+  "methods": [
+    "A",
+    "fixed_clean",
+    "fixed_noisy",
+    "equiv_clean",
+    "equiv_noisy"
+  ],
+  "models": {
+    "fixed_clean": {
+      "path": "algorithm\\results\\network_training\\fixed_clean\\model.pt",
+      "sha256": "5fd9a3e04aeff8b51724ba1cfc9a6ebf895ac3753f710205385e134654773768",
+      "epoch": 146,
+      "method": "MSE",
+      "model_name": "MSE",
+      "physics_weight": 0.0,
+      "modulus_scale": "global",
+      "min_axial_strain": null,
+      "displacement_correction": false,
+      "axial_first_pool": false,
+      "axial_second_pool": false,
+      "train_noise_levels": [
+        0.0
+      ],
+      "training_reader_settings": {
+        "dataset_root": "algorithm/data",
+        "batch_size": 16,
+        "seed": 20261109,
+        "num_workers": 0,
+        "pin_memory": false,
+        "verify_hashes": true,
+        "tensor_dtype": "float32",
+        "physics_cache_size": 4,
+        "noise_percent": 0.0,
+        "train_noise_levels": [
+          0.0
+        ],
+        "loading_mode": "resident"
+      },
+      "epochs_requested": 2000
+    },
+    "fixed_noisy": {
+      "path": "algorithm\\results\\network_training\\fixed_noisy\\model.pt",
+      "sha256": "e718f2438830e33aa86b1f20b8ae79db7c90ca6bf302c049d9bcafe9f6cebe73",
+      "epoch": 182,
+      "method": "MSE",
+      "model_name": "MSE",
+      "physics_weight": 0.0,
+      "modulus_scale": "global",
+      "min_axial_strain": null,
+      "displacement_correction": false,
+      "axial_first_pool": false,
+      "axial_second_pool": false,
+      "train_noise_levels": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0
+      ],
+      "training_reader_settings": {
+        "dataset_root": "algorithm/data",
+        "batch_size": 16,
+        "seed": 20261109,
+        "num_workers": 0,
+        "pin_memory": false,
+        "verify_hashes": true,
+        "tensor_dtype": "float32",
+        "physics_cache_size": 4,
+        "noise_percent": 0.0,
+        "train_noise_levels": [
+          0.0,
+          2.0,
+          4.0,
+          6.0,
+          8.0,
+          10.0
+        ],
+        "loading_mode": "resident"
+      },
+      "epochs_requested": 2000
+    },
+    "equiv_clean": {
+      "path": "algorithm\\results\\network_training\\equiv_clean\\model.pt",
+      "sha256": "2cff305e3dd5f3b6f0e84035340eeab0d85f210ba71b5d505d1852a460c65f9a",
+      "epoch": 375,
+      "method": "MSE",
+      "model_name": "MSE",
+      "physics_weight": 0.0,
+      "modulus_scale": "apparent",
+      "min_axial_strain": 1e-06,
+      "displacement_correction": false,
+      "axial_first_pool": false,
+      "axial_second_pool": false,
+      "train_noise_levels": [
+        0.0
+      ],
+      "training_reader_settings": {
+        "dataset_root": "algorithm/data",
+        "batch_size": 16,
+        "seed": 20261109,
+        "num_workers": 0,
+        "pin_memory": false,
+        "verify_hashes": true,
+        "tensor_dtype": "float32",
+        "physics_cache_size": 4,
+        "noise_percent": 0.0,
+        "train_noise_levels": [
+          0.0
+        ],
+        "loading_mode": "resident"
+      },
+      "epochs_requested": 2000
+    },
+    "equiv_noisy": {
+      "path": "algorithm\\results\\network_training\\equiv_noisy\\model.pt",
+      "sha256": "77c1b0813448e7a3c7c635fb443bbaccf51e33c8ecc6a26c4b1478178cd0f707",
+      "epoch": 282,
+      "method": "MSE",
+      "model_name": "MSE",
+      "physics_weight": 0.0,
+      "modulus_scale": "apparent",
+      "min_axial_strain": 1e-06,
+      "displacement_correction": false,
+      "axial_first_pool": false,
+      "axial_second_pool": false,
+      "train_noise_levels": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0
+      ],
+      "training_reader_settings": {
+        "dataset_root": "algorithm/data",
+        "batch_size": 16,
+        "seed": 20261109,
+        "num_workers": 0,
+        "pin_memory": false,
+        "verify_hashes": true,
+        "tensor_dtype": "float32",
+        "physics_cache_size": 4,
+        "noise_percent": 0.0,
+        "train_noise_levels": [
+          0.0,
+          2.0,
+          4.0,
+          6.0,
+          8.0,
+          10.0
+        ],
+        "loading_mode": "resident"
+      },
+      "epochs_requested": 2000
+    }
+  },
+  "settings": {
+    "split": "test",
+    "sample_ids": [
+      18697,
+      32232,
+      58855
+    ],
+    "field_sample_ids": [
+      18697,
+      32232,
+      58855
+    ],
+    "noise_levels": [
+      0.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0,
+      10.0
+    ]
+  },
+  "dataset_manifest_sha256": "5ba7ecfedcffc11a7b7a5e1b8699cbe6c68f4c6143fb7e898efafc38d9748a20",
+  "normalization": {
+    "length_mm": 100.0,
+    "force_N": 300.0,
+    "modulus_MPa": 1830.519648846803,
+    "force_per_thickness_N_per_mm": 93.75,
+    "displacement_mm": 0.05121496513793826,
+    "method": "Equal parent contributions; area-weighted geometric mean of stored nodal labels.",
+    "training_parent_count": 14000,
+    "training_parent_ids_sha256": "7964f631656dcb249d5aa2f2051fbe8d85574b6fc007db9c2bb4fac6370e63d1"
+  },
+  "thickness_mm": 3.2,
+  "source_evaluations": {
+    "algorithm\\results\\network_evaluation\\mse_test_equiv_noisy_adjoint_comparison": "91a9682ee088070f41a369f259b2529774cc79e96b0e44860537bad22ac53a80",
+    "algorithm\\results\\network_evaluation\\validation": "1b4f58ffd71f4374c61d04e3f4a1f1041c22db085a06d8d4a75853df5d57efa3",
+    "algorithm\\results\\network_evaluation\\mse_test_equiv_noisy_cases": "adce2c4d1e9eb570dfb0cef1edeccd5abc481bf2cef4761f6a12ac1b1e8558bf"
+  },
+  "source_fields_sha256": {
+    "grid_24x96/predictions.npz": "44a8b963a62ddf888091e67d19518d4e48c4eadb7f62ff28c550d58920c0298d",
+    "grid_28x120/predictions.npz": "322db8157b12faee2d78be40936f40afd452387cdcd6230ebcdaf8525b3e1ef8",
+    "grid_28x136/predictions.npz": "fa548562de0b3d676d3812809ace3abb99c89e8e02272b803e3827d6c52b812e"
+  },
+  "device": "cpu",
+  "torch_version": "2.11.0+cpu",
+  "rows": 90,
+  "files": {
+    "per_sample.csv": "c0e5683def9955eacc624d6ad99c507bbb818e936ee994e1dbd7fb802dcd328e",
+    "grid_24x172/predictions.npz": "c1cc11717529a0bd129242f9597ab4041fbea3ca622986378fddccfc9c5a7947",
+    "grid_28x120/predictions.npz": "2751ca62a4c168f790ea940ba75da4d3f1184122920742989e779b0dffb6a31f",
+    "grid_28x136/predictions.npz": "ceede7b1ed6449fb154fae95a0bd93d6268f77d3505fefe72e5881f937e190ad"
+  },
+  "plots_completed": true,
+  "comparison_source": {
+    "path": "algorithm\\results\\network_evaluation\\test_adjoint_comparison",
+    "sha256": "b89bb3e04e573d4fc345fd83d02c5f451932c1e3a7efe43d9dc1e1933ccd8129",
+    "unchanged_grids": {
+      "grid_28x120/predictions.npz": "a15073798d10d762b5c880769963433028ccf5ea820f7d65249a689aae33ba2c",
+      "grid_28x136/predictions.npz": "d687a8164513cdd3b1f8ccdd227be2d0d362e81f6af426e41561410e0346e924"
+    }
+  },
+  "replacement": {
+    "old_id": 27656,
+    "new_id": 32232,
+    "criterion": "Previously archived representative BIL case exhibiting lower fixed-scale error at all five nonzero noise levels, improved clean accuracy with equivalent-modulus scaling and retention of both benefits in the combined configuration. Selected for illustration after inspection.",
+    "source_fields_sha256": "a18661bce621d0eed153f88e4df80a07c292cb2abbc602273646d342e94cd4c4",
+    "source_directory": "algorithm\\results\\network_evaluation\\mse_test_bil_illustration_selection",
+    "source_files_sha256": {
+      "adjoint_32232/noise_00/l_curve.csv": "711b3a1d44a2ed2f1cef01679ea3cb6e0a254c3214c1275d3fcdd98b54e52499",
+      "adjoint_32232/noise_00/result.json": "5ee2aa560865b84b7da17712232669d612e1d7924b9113d6b0a049b2cfac0bff",
+      "adjoint_32232/noise_00/adjoint.npy": "785a145dbc9c41055a860db617b89516e829d9803a0bb9fa4dac55434da2e9dd",
+      "adjoint_32232/noise_02/l_curve.csv": "7b2d9a665f171d13268cec50008572a206f59aee335c55924499e92f5a6a1ce8",
+      "adjoint_32232/noise_02/result.json": "a20f6e9c44935b4348ffa2519b5d63665ad653afbe6a990950fb42360982ea9f",
+      "adjoint_32232/noise_02/adjoint.npy": "0dca4f9fee28512ff22f0c4a0083c0b2db8fbf2dca93104ada70974217e1f1f7",
+      "adjoint_32232/noise_04/l_curve.csv": "0727ea143f9d829cad0365e4a6d75acb5d0801f688c26804df62f79f5b3dbae6",
+      "adjoint_32232/noise_04/result.json": "a2a700ea631dc3eb0c9444150c69087c905cba0a8480da585ca0fb6e42477cbf",
+      "adjoint_32232/noise_04/adjoint.npy": "53f869347ecc1709556a0fafdbcc4bfd7fb9cd05966ad82a003440932bc090c0",
+      "adjoint_32232/noise_06/l_curve.csv": "a2763143f044c78f22c68850d00e44a2edf41cbc90d6752f4e07138a62df2947",
+      "adjoint_32232/noise_06/result.json": "3da76ecf82cd3bafb4ce5f43d675c4fe564df60a72e0acd6fb08c0079c6bc42c",
+      "adjoint_32232/noise_06/adjoint.npy": "7a6f90e5fed78af93e25d675057c098e66363b5a19fedd9fd09a46965189c593",
+      "adjoint_32232/noise_08/l_curve.csv": "2b18a1c9c65792a122d30dbbd94a30bf5f2765d42c2277a9f870e42b588a2795",
+      "adjoint_32232/noise_08/result.json": "4fbd5ef2fe4ea8d3405b11f5ce04c71ce48def8fb3581a89b74f252ef2782e0b",
+      "adjoint_32232/noise_08/adjoint.npy": "7d9d448768744a86433ddff589da1aad9fffd08df416c1877d7e3132080814a0",
+      "adjoint_32232/noise_10/l_curve.csv": "47440138514facb9b477422f6a384e3cf28214ef5e0c34f4718b6156e8cfcf9f",
+      "adjoint_32232/noise_10/result.json": "77f3f2f3e18ffef1fd35d4135f3a52c2976c5de145d53e3acd0df1d9a894b2a4",
+      "adjoint_32232/noise_10/adjoint.npy": "0a25d1f4f0e43eb30f7f3acf94ae6b8768babf075cb49dfd7341f6ba8de3eb74"
+    },
+    "adjoint_solver": [
+      {
+        "noise_percent": 0.0,
+        "gamma": 2.1209508879201927e-12,
+        "iterations": 666,
+        "gradient_inf": 9.488180084915818e-08,
+        "convergence": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "noise_percent": 2.0,
+        "gamma": 1.206792640639329e-08,
+        "iterations": 236,
+        "gradient_inf": 3.287177360400493e-08,
+        "convergence": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "noise_percent": 4.0,
+        "gamma": 5.4286754393238595e-08,
+        "iterations": 334,
+        "gradient_inf": 9.075323869867686e-08,
+        "convergence": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "noise_percent": 6.0,
+        "gamma": 7.906043210907685e-08,
+        "iterations": 344,
+        "gradient_inf": 9.62878478683103e-08,
+        "convergence": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "noise_percent": 8.0,
+        "gamma": 1.1513953993264457e-07,
+        "iterations": 392,
+        "gradient_inf": 1.6193071463853782e-07,
+        "convergence": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "noise_percent": 10.0,
+        "gamma": 1.6768329368110066e-07,
+        "iterations": 438,
+        "gradient_inf": 1.7819844082148442e-07,
+        "convergence": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      }
+    ]
+  },
+  "adjoint_consistent_mass": {
+    "policy": "BIL, EXP, and GRF use monotonically increasing per-noise regularization coefficients from the 50-point log grid.",
+    "weight": "consistent_q4_mass",
+    "cases": {
+      "18697_noise_00": {
+        "sample_id": 18697,
+        "noise_percent": 0,
+        "gamma": 6.866488450042998e-13,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.2755854520601728,
+        "iterations": 308,
+        "evaluations": 339,
+        "optimizer_success": true,
+        "elapsed_s": 15.86814689997118
+      },
+      "18697_noise_02": {
+        "sample_id": 18697,
+        "noise_percent": 2,
+        "gamma": 9.102981779915227e-11,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.5938364928433674,
+        "iterations": 105,
+        "evaluations": 118,
+        "optimizer_success": true,
+        "elapsed_s": 6.688346699986141
+      },
+      "18697_noise_04": {
+        "sample_id": 18697,
+        "noise_percent": 4,
+        "gamma": 1.9306977288832457e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.7354519268299555,
+        "iterations": 111,
+        "evaluations": 118,
+        "optimizer_success": true,
+        "elapsed_s": 7.019045400025789
+      },
+      "18697_noise_06": {
+        "sample_id": 18697,
+        "noise_percent": 6,
+        "gamma": 2.811768697974225e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.8490208144487936,
+        "iterations": 117,
+        "evaluations": 125,
+        "optimizer_success": true,
+        "elapsed_s": 6.836985000001732
+      },
+      "18697_noise_08": {
+        "sample_id": 18697,
+        "noise_percent": 8,
+        "gamma": 4.0949150623804193e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.9373560243375949,
+        "iterations": 124,
+        "evaluations": 133,
+        "optimizer_success": true,
+        "elapsed_s": 7.810763199988287
+      },
+      "18697_noise_10": {
+        "sample_id": 18697,
+        "noise_percent": 10,
+        "gamma": 5.963623316594636e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 1.0115050689512657,
+        "iterations": 133,
+        "evaluations": 138,
+        "optimizer_success": true,
+        "elapsed_s": 8.320811299956404
+      },
+      "58855_noise_00": {
+        "sample_id": 58855,
+        "noise_percent": 0,
+        "gamma": 1.9306977288832496e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 1.3436635570647995,
+        "iterations": 180,
+        "evaluations": 205,
+        "optimizer_success": true,
+        "elapsed_s": 10.113898899988271
+      },
+      "58855_noise_02": {
+        "sample_id": 58855,
+        "noise_percent": 2,
+        "gamma": 2.811768697974231e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 1.6648147476939223,
+        "iterations": 148,
+        "evaluations": 167,
+        "optimizer_success": true,
+        "elapsed_s": 8.449521099973936
+      },
+      "58855_noise_04": {
+        "sample_id": 58855,
+        "noise_percent": 4,
+        "gamma": 4.094915062380427e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 2.0095066377763473,
+        "iterations": 131,
+        "evaluations": 146,
+        "optimizer_success": true,
+        "elapsed_s": 6.914928200014401
+      },
+      "58855_noise_06": {
+        "sample_id": 58855,
+        "noise_percent": 6,
+        "gamma": 5.963623316594636e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 2.310131645540166,
+        "iterations": 138,
+        "evaluations": 152,
+        "optimizer_success": true,
+        "elapsed_s": 8.919668399961665
+      },
+      "58855_noise_08": {
+        "sample_id": 58855,
+        "noise_percent": 8,
+        "gamma": 8.685113737513521e-10,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 2.5535053706457624,
+        "iterations": 137,
+        "evaluations": 148,
+        "optimizer_success": true,
+        "elapsed_s": 8.645963199960534
+      },
+      "58855_noise_10": {
+        "sample_id": 58855,
+        "noise_percent": 10,
+        "gamma": 1.2648552168552958e-09,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 2.7554199865151547,
+        "iterations": 138,
+        "evaluations": 147,
+        "optimizer_success": true,
+        "elapsed_s": 5.6773102000006475
+      },
+      "32232_noise_00": {
+        "sample_id": 32232,
+        "noise_percent": 0,
+        "gamma": 2.1209508879201927e-12,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.3855009721010415,
+        "iterations": 745,
+        "evaluations": 839,
+        "optimizer_success": true,
+        "elapsed_s": 45.733230100013316
+      },
+      "32232_noise_02": {
+        "sample_id": 32232,
+        "noise_percent": 2,
+        "gamma": 5.689866029018281e-09,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.8492704339300368,
+        "iterations": 199,
+        "evaluations": 211,
+        "optimizer_success": true,
+        "elapsed_s": 11.63601459999336
+      },
+      "32232_noise_04": {
+        "sample_id": 32232,
+        "noise_percent": 4,
+        "gamma": 8.28642772854686e-09,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 0.9773232096987793,
+        "iterations": 204,
+        "evaluations": 213,
+        "optimizer_success": true,
+        "elapsed_s": 12.673562999989372
+      },
+      "32232_noise_06": {
+        "sample_id": 32232,
+        "noise_percent": 6,
+        "gamma": 1.206792640639329e-08,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 1.1282815372518007,
+        "iterations": 226,
+        "evaluations": 233,
+        "optimizer_success": true,
+        "elapsed_s": 15.503725299960934
+      },
+      "32232_noise_08": {
+        "sample_id": 32232,
+        "noise_percent": 8,
+        "gamma": 1.7575106248547893e-08,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 1.295674850537593,
+        "iterations": 253,
+        "evaluations": 263,
+        "optimizer_success": true,
+        "elapsed_s": 13.207663099979982
+      },
+      "32232_noise_10": {
+        "sample_id": 32232,
+        "noise_percent": 10,
+        "gamma": 2.5595479226995333e-08,
+        "gamma_policy": "per_noise_50pt_grid",
+        "weight": "consistent_q4_mass",
+        "relative_l1_percent": 1.4792994433280164,
+        "iterations": 293,
+        "evaluations": 304,
+        "optimizer_success": true,
+        "elapsed_s": 18.541945300006773
+      }
+    }
+  },
+  "figure_files": {
+    "figures/sample_18697_prediction.pdf": "0e1789fb936ce7e34f6c3991372acbd4c8105b8bfbc81c9ce58baa5993cfe85d",
+    "figures/sample_18697_prediction.png": "5403cd81c840e216aab3da17bb3f66e60ace65c1fb51dd0036bb4136d6ed7e85",
+    "figures/sample_18697_relative_error.pdf": "ddbd88d8127b1b78b53c9c583517734d7b2c77a2736788e561f0d2966b7012ea",
+    "figures/sample_18697_relative_error.png": "8a5da49f86a8c19e31e7dccbff63d3fc0d739beb3e476966b9ebeb9646da4434",
+    "figures/sample_18697_truth.pdf": "27fde5bc42f5037230820a17688dd62bd213b78acf1df69f9c1cb801520e36db",
+    "figures/sample_18697_truth.png": "3b528de29ae61830db55fd954ce645a33474f3c4bb14198cec47005ee6be5071",
+    "figures/sample_32232_prediction.pdf": "d1a7002cc00da5d69409affa7ce9726b02c9332606fe4562ad626153b382c259",
+    "figures/sample_32232_prediction.png": "c669eb44eb72b305d5c3818e442273346a26cad2ead57fd7e8d3942125f0fc10",
+    "figures/sample_32232_relative_error.pdf": "a385a5e47ab2155fa6a1d0a261f5091c6654c2116de1f0d10fc43d9c8cf27987",
+    "figures/sample_32232_relative_error.png": "06941d14bcdf578a3b1cb9e0f84bfff87f4b0dcd0d9bc0c5d892e0dfa789de99",
+    "figures/sample_32232_truth.pdf": "66ab57aa2276493b11fbb80e2954b41324b5ee52eb0c22968db521db37c4eb90",
+    "figures/sample_32232_truth.png": "cdb623fe959c8d63bbf37f6cdf9d09d330c8f4d358533e03083ec0b3aaa45259",
+    "figures/sample_58855_prediction.pdf": "584642d7005b238cbb9815d39205b5836246a65a7091d22dd9ada23fefe92de4",
+    "figures/sample_58855_prediction.png": "556ff6a0bc51b1dcc1c97ac951ab3dcefee22fcbef23f5023a2dcadc5cc0d746",
+    "figures/sample_58855_relative_error.pdf": "c0d9a0af1bd3a2594d4750aab1967de0c2c34fd35b2eea96e927f747025b2d45",
+    "figures/sample_58855_relative_error.png": "fdce42e776ed9a6922c0254cc631e5d81ba5f6e4bed6ec5122945b143d9b8754",
+    "figures/sample_58855_truth.pdf": "f53691193f98ff9cf03696e7aed49b571c19e2f557a6605fa8f8c20787419b9b",
+    "figures/sample_58855_truth.png": "257db483a982d1d916dda43d92abc2e9fe5b0d6e1283bd8d8e5fcc6a456bbe2f",
+    "figures/test_truth_fields.pdf": "e449049976179480ecef67a3210be64b5848e2a62d8f58245f7c05729f921560",
+    "figures/test_truth_fields.png": "a659ba3c4468f520850b5eade49efa6fbb3f15b3ccffeee78fce3b5eebe8a466"
+  },
+  "field_panel_methods": [
+    "A",
+    "fixed_clean",
+    "fixed_noisy",
+    "equiv_clean",
+    "equiv_noisy"
+  ],
+  "relative_l1_definition": "FE-GIN nodewise relative L1: 100 times sum of absolute nodal modulus errors divided by sum of absolute reference nodal moduli.",
+  "relative_l1_recomputed_from": "Frozen modulus fields and predictions; pointwise fields retained.",
+  "grf_update": {
+    "parent": "test_adjoint_comparison_run02",
+    "parent_metadata_sha256": "0dfee38ccf984d3264c4852db8d368a1d569fea36e202bb47b21be4b8817cdd1",
+    "fixed_gamma": 1.2648552168552958e-09,
+    "source": "grf_58855_asm_full_scan",
+    "fields_sha256": "7b6b69cdebf3832bbbf5cf425d74ffc9130f986d243c5acc27230a5fa80bd8e0",
+    "provenance": "Fixed 2% archive gamma; field values from the independent consistent-mass scan. Only GRF ASM updated. Original observations, four network outputs and all BIL and EXP results unchanged.",
+    "timing": "timing/timing.jsonl"
+  }
+}

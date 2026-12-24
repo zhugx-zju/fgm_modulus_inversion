@@ -1,0 +1,10 @@
+{
+  "field_colormaps": {
+    "value": "viridis",
+    "absolute_error": "Blues",
+    "signed_residual": "RdBu_r"
+  },
+  "plotted_relative_error": "100*abs(u_model-u_DIC)/s_DIC",
+  "stored_relative_residual": "100*(u_model-u_DIC)/s_DIC; signed values retained in point_fields.csv",
+  "description": "Absolute relative error |e_c| = 100 * |u_model,c - u_DIC,c| / s_c (%); signed residuals e_c are retained in the per-point CSV. s_c = ||u_DIC,c||_W / sqrt(sum(w)) after removing rigid translation and infinitesimal rotation. Global relative displacement error eps_c = 100 * ||u_model,c - u_DIC,c||_W / ||u_DIC,c||_W. The denominator depends only on DIC measurements and is shared across all models."
+}

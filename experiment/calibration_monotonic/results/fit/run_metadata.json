@@ -1,0 +1,743 @@
+{
+  "workflow": "material_calibration",
+  "status": "computed",
+  "solver": {
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "mip_gap": 0.0
+  },
+  "source_hashes": {
+    "experiment\\calibration_monotonic\\40\\40_1.xlsb": "bb4405b22901c4ecefe8ef26a74d2a83bb5ae4832a3fa4e0ea61e1e96e1ddb38",
+    "experiment\\calibration_monotonic\\40\\40_2.xlsb": "bedec8024dacf9ae04c9af352ebdcf744d447f0f4af815a16e42e24463759823",
+    "experiment\\calibration_monotonic\\40\\40_3.xlsb": "ca16504c59f714215da365b879fb5ed530f6f906256729b23780f653659e28ed",
+    "experiment\\calibration_monotonic\\40\\40_4.xlsb": "a016432eb5a13341406b5de0ec9c2808d746e7f1cb6703d5828c5944f6651309",
+    "experiment\\calibration_monotonic\\50\\50_1.xlsb": "2c412d4ca0759d0f2e15c62e015df7b25938fd32de20ba2592912f44bd7f8ba0",
+    "experiment\\calibration_monotonic\\50\\50_2.xlsb": "a0ecda3b965ba3077bbf3ba401a2abe253e2c31957f8b8445516dbbf854b6cd5",
+    "experiment\\calibration_monotonic\\50\\50_3.xlsb": "9fabe0224f3a9ad17c7697f4c43ec6deb060008045a713971f2764d6045f2135",
+    "experiment\\calibration_monotonic\\50\\50_4.xlsb": "4d4bc7778e6e68a2f253892130912cb9ffc3922e508702af5349b39ba8c6c8a3",
+    "experiment\\calibration_monotonic\\60\\60_1.xlsb": "23b78086b694212b8b594c3097849cec27469e69a181da95d20d2a461872f312",
+    "experiment\\calibration_monotonic\\60\\60_2.xlsb": "fc944d76a856cab36162683b6edcab596ab608bfa4b2b9036a1d487a82f2f16d",
+    "experiment\\calibration_monotonic\\60\\60_3.xlsb": "85be2103bcef64f9946f15b2d84ec3c74cc5dae2d19b1352df89f7e4759ed1e6",
+    "experiment\\calibration_monotonic\\60\\60_4.xlsb": "16497f2db65512368050cd6a32500ded708d16053b62c92f30fbcdfeed107d81",
+    "experiment\\calibration_monotonic\\70\\70_1.xlsb": "fa57c0482ac0b1cee0fbbe57f5099783e502b9158c1bd050ef08f140ea74e941",
+    "experiment\\calibration_monotonic\\70\\70_2.xlsb": "2e9d3595f28a1c1f1f52bde1025850a8072b574a6749f8bfff320b07f2ea215a",
+    "experiment\\calibration_monotonic\\70\\70_3.xlsb": "5e9c13675c5a8aa936a53fdc50efa867e5feae492d9e57571474b71245f6e44c",
+    "experiment\\calibration_monotonic\\70\\70_4.xlsb": "e8c046817ad2236c24fa4d0e7259c78972e86bf80ebd6a42c99b6c3d3d6bd479",
+    "experiment\\calibration_monotonic\\80\\80_1.xlsb": "6090c02b34f04a624ebeb01a4470843c62fd400ede7191a6a87173c164e29a1f",
+    "experiment\\calibration_monotonic\\80\\80_2.xlsb": "7d54925ca1d1f1ef268bcb322f874851d5eef1e8de4b192265b3565ac0e0d4e7",
+    "experiment\\calibration_monotonic\\80\\80_3.xlsb": "2a8ed4ebf7671dc88b52318fc6029ecf29587f294db2f34bae73fc6cbc2b49c1",
+    "experiment\\calibration_monotonic\\80\\80_4.xlsb": "43a619ea9be9690f66489e669551f7b7ee2a203044d99b39326fce4840aa6da5",
+    "experiment\\calibration_monotonic\\90\\90_1.xlsb": "082987f11374171c8168f839de86682816562912b2c11e53945ac07057bdc613",
+    "experiment\\calibration_monotonic\\90\\90_2.xlsb": "e46c7b1ec6984167113b0c2a038853758673c663c9177fcebf082e5b9e675d32",
+    "experiment\\calibration_monotonic\\90\\90_3.xlsb": "f322f7f0ee9f6d3e57b029220652282ee517f91a628fe4054e68ee447d411fa6",
+    "experiment\\calibration_monotonic\\90\\90_4.xlsb": "3129a5ee46dafb7666131106ea870eed43d334f8470e17d70e0c0ad7082bd9cc",
+    "experiment\\calibration_monotonic\\100\\100_1.xlsb": "ddba189a2f79787e842022e90e1d7d8e8e9b119ade5f15de0f1059ff60b74cf0",
+    "experiment\\calibration_monotonic\\100\\100_2.xlsb": "234aa5955695284c3540b41417046bdd8b2ade523addf507dd231aec51695514",
+    "experiment\\calibration_monotonic\\100\\100_3.xlsb": "094de6fd472e8234421822ad5eedd89e915178379a6e9c537652786adea85ed9",
+    "experiment\\calibration_monotonic\\100\\100_4.xlsb": "36d8914567a6dc4db8086eb9b94e48d40e362aaea9fa4b2e0fc45ccccb7610ba",
+    "experiment\\calibration_monotonic\\geometry.xlsx": "9279b6f86c6c043c388658bea302742c9c0e5d3d49cd72d0080f688bfd630a08"
+  },
+  "input_audit": {
+    "input_mode": "folders",
+    "source_hashes": {
+      "experiment\\calibration_monotonic\\geometry.xlsx": "9279b6f86c6c043c388658bea302742c9c0e5d3d49cd72d0080f688bfd630a08"
+    },
+    "block_selection": [
+      {
+        "specimen": "40-1",
+        "source": "40\\40_1.xlsb",
+        "block_peak_load_excursions_n": [
+          489.62401
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "40-2",
+        "source": "40\\40_2.xlsb",
+        "block_peak_load_excursions_n": [
+          488.4672
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "40-3",
+        "source": "40\\40_3.xlsb",
+        "block_peak_load_excursions_n": [
+          489.65999
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "40-4",
+        "source": "40\\40_4.xlsb",
+        "block_peak_load_excursions_n": [
+          429.18039
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "50-1",
+        "source": "50\\50_1.xlsb",
+        "block_peak_load_excursions_n": [
+          548.72078
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "50-2",
+        "source": "50\\50_2.xlsb",
+        "block_peak_load_excursions_n": [
+          552.00082
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "50-3",
+        "source": "50\\50_3.xlsb",
+        "block_peak_load_excursions_n": [
+          571.52043
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "50-4",
+        "source": "50\\50_4.xlsb",
+        "block_peak_load_excursions_n": [
+          540.8656
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "60-1",
+        "source": "60\\60_1.xlsb",
+        "block_peak_load_excursions_n": [
+          576.50083
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "60-2",
+        "source": "60\\60_2.xlsb",
+        "block_peak_load_excursions_n": [
+          576.7804100000001
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "60-3",
+        "source": "60\\60_3.xlsb",
+        "block_peak_load_excursions_n": [
+          578.05279
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "60-4",
+        "source": "60\\60_4.xlsb",
+        "block_peak_load_excursions_n": [
+          515.1724
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "70-1",
+        "source": "70\\70_1.xlsb",
+        "block_peak_load_excursions_n": [
+          654.8208
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "70-2",
+        "source": "70\\70_2.xlsb",
+        "block_peak_load_excursions_n": [
+          659.67801
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "70-3",
+        "source": "70\\70_3.xlsb",
+        "block_peak_load_excursions_n": [
+          656.03478
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "70-4",
+        "source": "70\\70_4.xlsb",
+        "block_peak_load_excursions_n": [
+          610.81917
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "80-1",
+        "source": "80\\80_1.xlsb",
+        "block_peak_load_excursions_n": [
+          749.77802
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "80-2",
+        "source": "80\\80_2.xlsb",
+        "block_peak_load_excursions_n": [
+          752.85002
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "80-3",
+        "source": "80\\80_3.xlsb",
+        "block_peak_load_excursions_n": [
+          744.57001
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "80-4",
+        "source": "80\\80_4.xlsb",
+        "block_peak_load_excursions_n": [
+          692.99841
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "90-1",
+        "source": "90\\90_1.xlsb",
+        "block_peak_load_excursions_n": [
+          876.13639
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "90-2",
+        "source": "90\\90_2.xlsb",
+        "block_peak_load_excursions_n": [
+          870.22479
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "90-3",
+        "source": "90\\90_3.xlsb",
+        "block_peak_load_excursions_n": [
+          879.5008
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "90-4",
+        "source": "90\\90_4.xlsb",
+        "block_peak_load_excursions_n": [
+          830.13198
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "100-1",
+        "source": "100\\100_1.xlsb",
+        "block_peak_load_excursions_n": [
+          1112.8399399999998
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "100-2",
+        "source": "100\\100_2.xlsb",
+        "block_peak_load_excursions_n": [
+          1095.67876
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "100-3",
+        "source": "100\\100_3.xlsb",
+        "block_peak_load_excursions_n": [
+          1084.20404
+        ],
+        "selected_block": 1
+      },
+      {
+        "specimen": "100-4",
+        "source": "100\\100_4.xlsb",
+        "block_peak_load_excursions_n": [
+          1025.1391899999999
+        ],
+        "selected_block": 1
+      }
+    ],
+    "geometry_without_curve": []
+  },
+  "independent_regression_checks": [
+    {
+      "specimen_id": "40-1",
+      "independent_E_MPa": 1012.5113347879294
+    },
+    {
+      "specimen_id": "40-2",
+      "independent_E_MPa": 958.4143145871931
+    },
+    {
+      "specimen_id": "40-3",
+      "independent_E_MPa": 1014.4852471379345
+    },
+    {
+      "specimen_id": "40-4",
+      "independent_E_MPa": 955.8584850106377
+    },
+    {
+      "specimen_id": "50-1",
+      "independent_E_MPa": 1151.6979792813822
+    },
+    {
+      "specimen_id": "50-2",
+      "independent_E_MPa": 1086.7768035822494
+    },
+    {
+      "specimen_id": "50-3",
+      "independent_E_MPa": 1150.9494855198677
+    },
+    {
+      "specimen_id": "50-4",
+      "independent_E_MPa": 1090.4301038776905
+    },
+    {
+      "specimen_id": "60-1",
+      "independent_E_MPa": 1280.3993771531111
+    },
+    {
+      "specimen_id": "60-2",
+      "independent_E_MPa": 1273.920815776228
+    },
+    {
+      "specimen_id": "60-3",
+      "independent_E_MPa": 1312.02263182913
+    },
+    {
+      "specimen_id": "60-4",
+      "independent_E_MPa": 1237.8489802269278
+    },
+    {
+      "specimen_id": "70-1",
+      "independent_E_MPa": 1509.9977665649426
+    },
+    {
+      "specimen_id": "70-2",
+      "independent_E_MPa": 1464.6500481506805
+    },
+    {
+      "specimen_id": "70-3",
+      "independent_E_MPa": 1486.3842874181148
+    },
+    {
+      "specimen_id": "70-4",
+      "independent_E_MPa": 1428.1557626378856
+    },
+    {
+      "specimen_id": "80-1",
+      "independent_E_MPa": 1635.409574572323
+    },
+    {
+      "specimen_id": "80-2",
+      "independent_E_MPa": 1574.600397368904
+    },
+    {
+      "specimen_id": "80-3",
+      "independent_E_MPa": 1665.1366302761421
+    },
+    {
+      "specimen_id": "80-4",
+      "independent_E_MPa": 1617.5305796492412
+    },
+    {
+      "specimen_id": "90-1",
+      "independent_E_MPa": 2103.3049280185537
+    },
+    {
+      "specimen_id": "90-2",
+      "independent_E_MPa": 2015.0036354154713
+    },
+    {
+      "specimen_id": "90-3",
+      "independent_E_MPa": 2077.5940258793685
+    },
+    {
+      "specimen_id": "90-4",
+      "independent_E_MPa": 2024.8081624543586
+    },
+    {
+      "specimen_id": "100-1",
+      "independent_E_MPa": 2515.901473897036
+    },
+    {
+      "specimen_id": "100-2",
+      "independent_E_MPa": 2543.7969055276744
+    },
+    {
+      "specimen_id": "100-3",
+      "independent_E_MPa": 2643.4510320141903
+    },
+    {
+      "specimen_id": "100-4",
+      "independent_E_MPa": 2563.676730232487
+    }
+  ],
+  "curve_display": {
+    "force_baseline": "median of initial configured baseline points",
+    "strain_zero": "zero-stress intercept of selected linear fit",
+    "crop": "nonnegative stress and corrected strain only"
+  },
+  "imposed_constraints": true,
+  "interpretation": "Joint consistency and monotonicity are selection priors, not independent validation.",
+  "dataset_id": "calibration_1023",
+  "run_id": "batch_1023",
+  "configuration_sha256": "69dc5e72be9df4adca833580a9d8324097e2acc6bfef8f1483fcc2e59f4ec7f7",
+  "data_catalog_sha256": "1d09c87d6c2f27955dd68b77f1301f4b3db60264968e22e3cb887c279ea27f67",
+  "acquisition_records": {
+    "experiment\\dic\\1\\force.xlsb": "3f0c3694d776ab0b940568293a2dece8827f63f6cff992d485e35051ee255026",
+    "experiment\\dic\\1\\disp.csv": "b55598c5590db4475c87275611083d37df1f7bfb1419a606ffb7d5d3f1f2c5b1"
+  },
+  "configuration": {
+    "PROJECT_ROOT": ".",
+    "ALGORITHM_ROOT": "algorithm",
+    "EXPERIMENT_ROOT": "experiment",
+    "RESULTS_ROOT": "experiment\\calibration_monotonic\\results",
+    "DATASET_ID": "calibration_1023",
+    "DATASET_NAME": "batch_1023",
+    "CASE_ID": "dic_r01_f480",
+    "DIC_DIRECTORY": "experiment\\dic\\1\\480N",
+    "FRAME_RANGE": [
+      813,
+      827
+    ],
+    "FORCE_FILE": "experiment\\dic\\1\\force.xlsb",
+    "TIMING_FILE": "experiment\\dic\\1\\disp.csv",
+    "PLATFORMS": {
+      "observation_1": {
+        "folder": "experiment\\dic\\1\\480N",
+        "stages": [
+          813,
+          827
+        ],
+        "run": 1,
+        "setting_N": 480,
+        "force_N": 393.58,
+        "force_note": "Nominal hold 480 N minus reference force 86.42 N; hold and image-force alignment assumed."
+      }
+    },
+    "FIT_CASES": [
+      "observation_1"
+    ],
+    "PREDICT_CASES": [],
+    "INPUTS_CONFIGURED": true,
+    "DATA_MODE": "dic",
+    "DATA_PROVENANCE": "experimental_dic",
+    "DIC_UNIT": "mm",
+    "DIC_COORDINATE_STATE": "deformed",
+    "DISPLACEMENT_REFERENCE": "initial_reference_image",
+    "FORCE_REFERENCE": "force_increment_from_record_start",
+    "FORCE_REFERENCE_NOTE": "393.58 N increment uses the recorded nominal hold and reference-force assumptions.",
+    "FORCE_ASSUMED": true,
+    "FORCE_PAIRING_CSV": "experiment\\dic\\1\\force_pairing.csv",
+    "DOMAIN_SOURCE": "dic_reference_bounds",
+    "GEO_L": 106.431375583,
+    "GEO_H": 18.6933294263,
+    "THICKNESS": 3.2,
+    "LOAD_SECTION_WIDTH": 18.6933294263,
+    "LOAD_SECTION_WIDTH_SOURCE": "dic_reference_bounds",
+    "INTERNAL_SIDE_BOUNDARY": "traction_free_approximation",
+    "REGISTRATION": {
+      "mode": "assumed_center",
+      "matrix": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "cloud_center_fem_mm": [
+        53.2156877915,
+        9.34666471315
+      ],
+      "note": "Reference coordinates X-DX,Y-DY; shared axis exchange and translation. ROI center corresponds to manufacturing center by assumption."
+    },
+    "MESH_SOURCE": "configured_grid",
+    "NEL_X": 121,
+    "NEL_Y": 19,
+    "PRIMARY_NU": 0.26,
+    "NU_VALUES": [
+      0.26
+    ],
+    "DISPLACEMENT_COMPONENT_WEIGHTS": [
+      1.0,
+      1.0
+    ],
+    "OUTSIDE_POINT_POLICY": "reject",
+    "REGULARIZATION_MODE": "gradient",
+    "GAMMA_CANDIDATES": [
+      1e-12,
+      2.1544346900318868e-12,
+      4.6415888336127725e-12,
+      1e-11,
+      2.1544346900318868e-11,
+      4.641588833612773e-11,
+      1e-10,
+      2.1544346900318779e-10,
+      4.6415888336127727e-10,
+      1e-09,
+      2.154434690031878e-09,
+      4.641588833612773e-09,
+      1e-08,
+      2.1544346900318822e-08,
+      4.641588833612773e-08,
+      1e-07,
+      2.1544346900318822e-07,
+      4.6415888336127725e-07,
+      1e-06,
+      2.1544346900318822e-06,
+      4.641588833612773e-06,
+      1e-05,
+      2.1544346900318823e-05,
+      4.641588833612772e-05,
+      0.0001
+    ],
+    "MAX_ITER": 1500,
+    "MAX_FUN": 12000,
+    "FTOL": 1e-12,
+    "GTOL": 1e-08,
+    "BAR1D_ELEMENTS": 50,
+    "BAR1D_REMOVE_ROTATION": true,
+    "BAR1D_CALIBRATION_OVERLAY": null,
+    "CALIBRATION_ID": "calibration_1023",
+    "CALIBRATION_ROOT": "experiment\\calibration",
+    "CALIBRATION_INPUT_MODE": "folders",
+    "CALIBRATION_GEOMETRY": "experiment\\calibration_monotonic\\geometry.xlsx",
+    "CALIBRATION_MANIFEST": "experiment\\calibration_monotonic\\specimens.csv",
+    "CALIBRATION_CSV": "experiment\\calibration_monotonic\\group_summary.csv",
+    "CALIBRATION_OUTPUT": "experiment\\calibration_monotonic\\results\\material_calibration\\batch_1023\\fit",
+    "CALIBRATION_BATCH": "1023",
+    "CALIBRATION_METHOD": "individual_window_joint_3pct_monotone",
+    "CALIBRATION_COMPARISON_ENABLED": false,
+    "CALIBRATION_BASELINE_POINTS": 10,
+    "CALIBRATION_MAX_DEVIATION": 0.03,
+    "CALIBRATION_TIME_LIMIT": 40.0,
+    "CALIBRATION_SETTINGS": {
+      "search_start_fraction": 0.05,
+      "search_end_fraction": 0.8,
+      "grid_step_fraction": 0.025,
+      "minimum_width_fraction": 0.1,
+      "minimum_points": 60,
+      "minimum_r2": 0.995,
+      "maximum_half_slope_difference": 0.05,
+      "minimum_positive_strain_steps": 0.9
+    },
+    "CALIBRATION_TREND_METHOD": "natural_cubic",
+    "MATERIAL_X_SIGN": -1,
+    "REGION_INFILL_PERCENT": [],
+    "REGION_BOUNDARIES_X": [],
+    "REGION_BOUNDARIES_CENTERED_X": [],
+    "REGION_BOUNDARIES_MANUFACTURING_X": [
+      -40.0,
+      -24.0,
+      -8.0,
+      8.0,
+      24.0,
+      40.0
+    ],
+    "SPECIMEN_GEOMETRY": {
+      "total_length": 220.0,
+      "grip_width": 40.0,
+      "gauge_width": 20.0,
+      "parallel_length": 150.0,
+      "grip_length": 25.0,
+      "thickness": 3.2
+    },
+    "SPECIMEN_INFILL_PERCENT": [
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "SPECIMEN_REGION_LENGTHS_MM": [
+      35.0,
+      16.0,
+      16.0,
+      16.0,
+      16.0,
+      16.0,
+      35.0
+    ],
+    "SPECIMEN_MODIFIER_OVERLAP_MM": 0.1,
+    "SPECIMEN_ROI_SCHEMATIC_MM": [
+      -56.0,
+      56.0,
+      -11.0,
+      11.0
+    ],
+    "NETWORK": {
+      "config_type": "mix",
+      "data_path": "algorithm\\data\\synthetic2d",
+      "load_type": "force_load",
+      "device": "cpu",
+      "filters_list": [
+        2,
+        32,
+        64,
+        128
+      ],
+      "kernel_size": 3,
+      "use_batch_norm": true,
+      "nu": 0.26,
+      "geoX": 106.431375583,
+      "geoY": 18.6933294263,
+      "nodesx": 122,
+      "nodesy": 20,
+      "method": "MSE",
+      "gamma": 1.0,
+      "lr_start": 0.0003,
+      "batch_size": 16,
+      "n_epochs": 1000,
+      "patience_lr": 10,
+      "patience_stop": 25,
+      "train_rto": 0.7,
+      "valid_rto": 0.2,
+      "preload": false,
+      "num": "all",
+      "save_format": "npz",
+      "noise_level": 0,
+      "noise_levels": [
+        0,
+        1,
+        3
+      ],
+      "eval_types": "all",
+      "bil_ratio": 0.3,
+      "exp_ratio": 0.3,
+      "grf_ratio": 0.4,
+      "variable_names": [
+        "method",
+        "nu",
+        "geoX",
+        "geoY",
+        "nodesx",
+        "nodesy",
+        "filters_list",
+        "kernel_size",
+        "batch_size",
+        "n_epochs",
+        "lr_start"
+      ]
+    },
+    "RANDOM_SEED": 20261109,
+    "FIGURE_DPI": 1200,
+    "FIGURE_FORMATS": [
+      "png",
+      "pdf"
+    ],
+    "FIGURE_STYLE": {
+      "font.size": 10,
+      "axes.labelsize": 10,
+      "axes.titlesize": 11,
+      "xtick.labelsize": 9,
+      "ytick.labelsize": 9,
+      "legend.fontsize": 8
+    },
+    "METHOD_COLORS": {
+      "A": "#284B63",
+      "D": "#42928C",
+      "P": "#D46B35",
+      "reference": "#777777"
+    },
+    "CALIBRATION_PLOT_COLORS": {
+      "specimens": "#56B4E9",
+      "mean": "#377EB8",
+      "trend": "#FF7F00",
+      "fit": "#377EB8"
+    },
+    "SPECIMEN_REGION_COLORS": [
+      "#66629A",
+      "#5B7BA1",
+      "#5192A2",
+      "#49A79F",
+      "#52BD96",
+      "#7AD07F",
+      "#B1DE5C"
+    ],
+    "OUTPUT_WORKFLOW_NAMES": {
+      "fits": "material_calibration",
+      "dic2d": "dic_experiment",
+      "geometry": "specimen_figures",
+      "inventory": "data_inventory"
+    },
+    "CASE_OUTPUT": "experiment\\calibration_monotonic\\results\\material_calibration\\batch_1023",
+    "RUN_NAME": "batch_1023",
+    "RUN_ID": "batch_1023",
+    "CONFIG_HASH": "69dc5e72be9df4adca833580a9d8324097e2acc6bfef8f1483fcc2e59f4ec7f7"
+  },
+  "environment": {
+    "python": "3.13.2 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:49:14) [MSC v.1929 64 bit (AMD64)]",
+    "executable": "python",
+    "numpy": "2.4.0",
+    "scipy": "1.17.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "git_revision": null,
+    "git_dirty": null,
+    "command": [
+      "algorithm/script/material_01_fit.py"
+    ]
+  },
+  "source_sha256": {
+    "config.py": "312896f342ddecf3278085585abd00fc5b5779f5143984b0bb2685102729807c",
+    "fgm_asm\\bar1d.py": "11ace48a6d39984078f61e65772b828fb309e198a98e5044d5f68abee752c9f9",
+    "fgm_asm\\fem_forward.py": "bde2f57ef5ef7d091f80fa950c79a898f7878fec4424ea5abc2892465d7a8266",
+    "fgm_asm\\grf.py": "ffd2705ed28c642e83299149d352695235bfa383abae3870e8f05292a4c1d28c",
+    "fgm_asm\\inverse_solver.py": "1a593ae135aeb6b580c92d82747ebb017dd24da35f7fc9deec6d282943a5db51",
+    "fgm_asm\\load_case.py": "79790b45054c6fa24c2ccb3c7b18e601b602927bac1975896976f75c554e8f06",
+    "fgm_asm\\l_curve.py": "74e0f900cf12de52c8ed86ccfd12dd0aa484968a36a1dce9eb006e4308c82788",
+    "fgm_asm\\material.py": "6d05410081dad296385f40e8083c429cc41a5351bbef2724c85449458411a8c6",
+    "fgm_asm\\mesh.py": "1024656e9608b8afcc7ec6e3908a9adbf8991fa64914e6b93565cb8756bd7432",
+    "fgm_asm\\observation.py": "dc82b0a2b3041d6808d87907059e7b57dfce4201fafcd79d6a984a17fc448e1a",
+    "fgm_asm\\regularization.py": "655b58cb8ff1c8c574574cfc6224e4efdae452647b3eda06fb2071391b8ca6ca",
+    "fgm_asm\\research.py": "cd5472873d13bdbb252da8c2187d60e71a4dfb551b8f5536844011807cb543dc",
+    "fgm_asm\\__init__.py": "eea06c1e7cf5ffe79e033adf820c112401b646430f4bcf3655fbdc13862c9c34",
+    "lib\\bar1d_workflow.py": "c76d3e7222e1c0233ae91b0933fed646ffb15a4801562a4737415f73597b8746",
+    "lib\\calibration_analysis.py": "9eaa25a19dcdd2b993a6b4b02120bdb2637c0a537e873f8f45773715a4085b6f",
+    "lib\\calibration_reference.py": "504d32138cb7b57dd0f421b94a300ece1f7854e7f5f2bb79cead23ca68754618",
+    "lib\\calibration_workflow.py": "8790b5581acb3c734616d053e029cfe8eb735e9a6d2e1550165468a5bbae426d",
+    "lib\\config_utils.py": "27fbf7766c449dbe02838cd4e63fcb4eef2733f37948ac88101efa90b65ce0d2",
+    "lib\\dic_case_reporting.py": "2f3df4ae33408d1f9c05695dfe77fc387630a10d537540e77df652f792810f4f",
+    "lib\\dic_case_workflow.py": "0c3c763acda7533b6ec1b91aaf3c6268952623cf41542146152697458c5b6216",
+    "lib\\dic_preprocessing.py": "50e496c7816dd4193f454698f1f6e409580e55a714393b2085e564d3664ce7e3",
+    "lib\\experiment_data.py": "f7c39f6bfdd9e092e1f893fec1792a2dd03ba2e04528aae871633868acda64c4",
+    "lib\\io_utils.py": "be64bd808fdb2cc75c19208326cc38d572369f08cdf2f8749ff2a24b2f8b3e55",
+    "lib\\material_regions.py": "247cfaab65ea084d04175466c37a6241018586a67b0d3b20111fa81aed0b2e7c",
+    "lib\\results_io.py": "1c59e3fc9aa82466d877069e2c9da7cdf8ff7f57525d72269132464dc050197a",
+    "lib\\run_layout.py": "06b1adebf0aae996f70536472a9f94cacdf1a9ddef33eddeea8163fe7cb60d03",
+    "lib\\tensile_calibration.py": "59ac0f12026ce40a5875eb70a0effc1141a68723fa969d23db067b98250e6b8c",
+    "lib\\__init__.py": "cee96f9d84d28c0a84b710640de16b3544a2187987c25735016fc188df7db10e",
+    "script\\bar1d_displacement_01_inverse.py": "e57efc16b0205dcdf6ee552a492721c77a234b7a0bfbd1d422df5a4fde696a6f",
+    "script\\bar1d_displacement_01_plot_inverse.py": "fdcf75acee89c2ac0f2bff5caa6ca1f26f4c88cfa5b81f5cc817cfcf2f9d18f7",
+    "script\\dic2d_01_plot_inputs.py": "decdb337add11ad078963e008c49f49cbc621e95ca1a73a7ada117ed38d2db9a",
+    "script\\dic2d_01_prepare.py": "7c2a3d12f5ae72dbcc9669d119792c2a1f9fbe43081c4a4f4c7a0c8fe8982184",
+    "script\\dic2d_02_forward_calibrated.py": "5a1773e60bb9580b471ab3dc333b6e809165b16094be1ed2b4b22a0e29001f5f",
+    "script\\dic2d_02_plot_forward.py": "bea5b5874caf010a53260f072fa2eb5c176328512d7c60c5bc5e895713d9dac3",
+    "script\\dic2d_03_inverse.py": "9f63eaa4a3cc8733510ac858e19c2c1bdb64131471e250d1f5d1b0c3e56ee837",
+    "script\\dic2d_03_plot_inverse.py": "2c867c55d72ae6a8c80cd8ae8cee3225094898689013b39d0f992b37a87e90c0",
+    "script\\dic2d_04_compare.py": "6d3ab89abb9db772997d0ccd6858fb8ba279eb069f46fb75b754ff4c380bdf06",
+    "script\\dic2d_04_plot_comparison.py": "f1864bb6a7f81ae77738870351ccd93ad7a4c5fc6ce6ccfd4923835b461910c9",
+    "script\\geometry_01_generate.py": "c6b8dcc454635a80badfe12b7c3212f32c859c068f5cf03d736194eadeec98b0",
+    "script\\geometry_02_plot.py": "cc8e5af878f0909a2d022074b33915ebe3e5a7fb5941587f6e859bc8f2e97e6e",
+    "script\\material_01_fit.py": "4eaa10ffd9130fce7997a22ec47339a61af08fc1e554931841a5c04aa64463bd",
+    "script\\material_01_plot.py": "ac4e2225dd66a782ff1f959ae1a9c5a3340aeab8516f3090cbed51dd19043161",
+    "script\\_bootstrap.py": "6b5411696b0ac51cccf9ada8ffdc38ace9db1b0b039ac08c95c2b6eb2d6ab688",
+    "script\\__init__.py": "60b6c4895e184cc01cb63d8541fefdbf34d97e84464799ecbd9c96bb3d3f6c9c"
+  }
+}

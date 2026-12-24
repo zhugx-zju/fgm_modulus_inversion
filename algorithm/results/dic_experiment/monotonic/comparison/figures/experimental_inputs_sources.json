@@ -1,0 +1,49 @@
+{
+  "case_id": "monotonic",
+  "fem_x_infill_percent": [
+    100,
+    90,
+    80,
+    70,
+    60,
+    50,
+    40
+  ],
+  "manufacturing_infill_percent": [
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "forward_source": "frozen_stage_2",
+  "input_figure_panel_c": "Layerwise forward relative residuals",
+  "full_forward_figure": "dic_calibrated_forward_displacement_and_relative_residuals.pdf",
+  "displacement_rms_scale_mm": [
+    0.1145113239408358,
+    0.0080500645519373
+  ],
+  "source_sha256": {
+    "algorithm\\results\\dic_experiment\\monotonic\\prepared\\run_metadata.json": "8974e3ef4331282aa0aa817509ea74055a374a36df267f85d279d4a822365ffb",
+    "algorithm\\results\\dic_experiment\\monotonic\\prepared\\fields.npz": "6fff9212c4d35433b3fcfb79d3cc44c1f87639e0f69eb2319149e0d2f6110ff9",
+    "experiment\\calibration_monotonic\\results\\fit\\group_summary.csv": "c2ebc7527e1d84acca1d2fdb826daa7e15e9a7f6be4cb1009a20b413c495cb9f",
+    "experiment\\calibration_monotonic\\results\\fit\\infill_modulus_mean_sd.pdf": "929677a9bc97aa719019a95fe6b639b9de39736022a6cc9c744324a748a939de",
+    "algorithm\\results\\dic_experiment\\monotonic\\forward_calibrated\\run_metadata.json": "c3cc4bdfc2f2b4f4ce0da9c7053ebf3486b32b187c37069bc0532c348bcb7078",
+    "algorithm\\results\\dic_experiment\\monotonic\\forward_calibrated\\nu_0.30\\fields.npz": "110156c9101dad1354cbc673df5454a1202129516e91d5a0360e463d90fed62f",
+    "algorithm\\results\\dic_experiment\\monotonic\\forward_calibrated\\nu_0.30\\observation_1\\point_fields.csv": "f184da085483bd8441c1f5007e6431250bb356d6d4eae52f1b5bdd4cb1026e74"
+  },
+  "command": [
+    "algorithm/script/dic2d_02_plot_forward.py",
+    "--experimental-inputs",
+    "--input",
+    "algorithm\\results\\dic_experiment\\monotonic\\prepared",
+    "--calibration",
+    "experiment\\calibration_monotonic\\results\\fit\\group_summary.csv",
+    "--forward-source",
+    "algorithm\\results\\dic_experiment\\monotonic\\forward_calibrated",
+    "--output",
+    "algorithm\\results\\dic_experiment\\monotonic\\comparison\\figures"
+  ]
+}

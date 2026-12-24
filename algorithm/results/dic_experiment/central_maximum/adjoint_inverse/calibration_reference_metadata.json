@@ -1,0 +1,66 @@
+{
+  "calibration_source": "experiment/calibration_central_maximum/results/fit/group_summary.csv",
+  "calibration_source_sha256": "ad93c93ceb70a375d316946b4e60d0cfae9a737f363e02d581199e0da0acf5e3",
+  "registration": {
+    "mode": "roi_center_assumed",
+    "material_x_sign": 1,
+    "manufacturing_offset_mm": -56.4095,
+    "manufacturing_roi_mm": [
+      -56.4095,
+      56.4095
+    ],
+    "interpretation": "Assumed alignment: ROI center equals manufacturing center; not measured registration.",
+    "note": "Original +Y is axial; use the DIC ROI center without rescaling."
+  },
+  "calibration_used_in_inversion": false,
+  "trend_method": "natural_cubic",
+  "trend_infill_support_percent": [
+    70.0,
+    100.0
+  ],
+  "trend_spatial_mapping": "C2 clamped cubic infill interpolation: outer groups at DIC display endpoints; interior groups at manufacturing layer centers; zero endpoint slopes.",
+  "trend_position_assumption": "The two outer layer states are assigned to the DIC display endpoints for the continuous reference only.",
+  "trend_knots_manufacturing_x_mm": [
+    -56.4095,
+    -32.0,
+    -16.0,
+    0.0,
+    16.0,
+    32.0,
+    56.4095
+  ],
+  "trend_knots_dic_x_mm": [
+    0.0,
+    24.4095,
+    40.4095,
+    56.4095,
+    72.40950000000001,
+    88.40950000000001,
+    112.819
+  ],
+  "trend_knots_infill_percent": [
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    90.0,
+    80.0,
+    70.0
+  ],
+  "trend_knots_E_MPa": [
+    1591.3392412849207,
+    1790.0663041997009,
+    2253.583289595592,
+    2663.275361640995,
+    2253.583289595592,
+    1790.0663041997009,
+    1591.3392412849207
+  ],
+  "trend_endpoint_infill_slopes_per_mm": [
+    2.220446049250313e-16,
+    0.0
+  ],
+  "trend_minimum_infill_slope_per_mm": -0.8545451784799143,
+  "trend_minimum_directional_infill_slope_per_mm": 0.0,
+  "interpretation": "Independent group reference; spatial placement follows the recorded registration assumptions."
+}

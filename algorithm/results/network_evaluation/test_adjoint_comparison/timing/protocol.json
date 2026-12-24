@@ -1,0 +1,23 @@
+{
+  "hardware": "Intel Core Ultra 9 285H",
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:16:45) [MSC v.1942 64 bit (AMD64)]",
+  "system": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "torch": "2.11.0+cpu",
+  "threads": 1,
+  "checkpoint": "results\\network_training\\equiv_noisy\\model.pt",
+  "checkpoint_sha256": "77c1b0813448e7a3c7c635fb443bbaccf51e33c8ecc6a26c4b1478178cd0f707",
+  "parent_run": "numerical_scaling_and_timing",
+  "parent_timing_sha256": "0d78144cf2204ffbb937d3e4f2e0399ffdc5b7bfb07cbede38c645ca4b0d21a7",
+  "network": "Frozen per-observation 31 network timings following 10 warmups, same checkpoint, hardware, inputs and protocol as parent.",
+  "adjoint": "BIL and EXP unchanged. GRF repeated once per observation with _adjoint on one CPU thread at the fixed gamma, including setup. Iterations and time refer to this CPU run. Figure data are the corresponding server solves.",
+  "algorithm_commit": "372d35a87e367e2249f44143397dad3483d0eaa3",
+  "source_fields": {
+    "per_sample.csv": "626d8fb62ed9c4881827d13d15c69321d302f74cb3190020dcfeeb934f3675dd",
+    "grid_24x172/predictions.npz": "e16e07b1f5059d9ad297155ea2d7fd794ae9737777965e808cfc37ff67c4be71",
+    "grid_28x120/predictions.npz": "0bbd5d5a6ac9cd1fdb46188f39958252b2f49e11eac12e58eadba6649072dd35",
+    "grid_28x136/predictions.npz": "c0ffafd884dd91de24f5510dc3d7bef2c685402d011e19bf65cacc71507e7022"
+  },
+  "timing_sha256": "c6caac09942535d1ce0f3c049c9d0c14fe372f01444e7fb66f92f07dea5bdb96"
+}
