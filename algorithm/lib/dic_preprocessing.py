@@ -746,9 +746,11 @@ def _plot_network_dic_fields(directory,inputs,predictions,reference,scale,figure
                             *sizes['comparison_width_limits_in'])
             canvas_height = sizes['comparison_row_in'][many_columns]*len(rows)+sizes['comparison_margin_in'][many_columns]
         with publication_style(figure_config) as options:
-            fig,axes=plt.subplots(len(rows),columns+1,squeeze=False,
-                                 figsize=(width,canvas_height),
-                                 gridspec_kw={'width_ratios':[1]*columns+[.055]},layout='constrained')
+            profile_height = 2.0
+            fig = plt.figure(figsize=(width, canvas_height + profile_height), layout='constrained')
+            sub_top, sub_bot = fig.subfigures(2, 1, height_ratios=[canvas_height, profile_height], hspace=0.04)
+            axes = sub_top.subplots(len(rows), columns+1, squeeze=False,
+                                    gridspec_kw={'width_ratios': [1]*columns+[.055]})
             fig.get_layout_engine().set(w_pad=0.025, wspace=0.012)
             for row,(quantity,unit,fields) in enumerate(rows):
                 error = row % 2 == 1
@@ -797,13 +799,47 @@ def _plot_network_dic_fields(directory,inputs,predictions,reference,scale,figure
                     cax.set_axis_off()
                 else:
                     round_ticks = unit in ('MPa', '%')
-                    field_colorbar(fig, artist, color_axis=cax, label=f'{quantity} ({unit})',
+                    field_colorbar(sub_top, artist, color_axis=cax, label=f'{quantity} ({unit})',
                                    configuration=figure_config, tick_count=4 if round_ticks else 2,
                                    round_ticks=round_ticks)
                     cax.yaxis.label.set_size(8.5)
                     cax.yaxis.labelpad = 2
                     cax.tick_params(axis='y', labelsize=8, pad=2)
                     cax.set_box_aspect(3.4)
+            # Bottom panel (d): width-averaged axial modulus profile comparison
+            ax_prof = sub_bot.subplots(1, 1)
+            x_line = np.linspace(0.0, length, nx)
+            profile_styles = [
+                dict(color='#333333', linestyle=':', linewidth=1.6),
+                dict(color='#0072B2', linestyle='--', linewidth=1.7),
+                dict(color='#D55E00', linestyle='-', linewidth=1.8),
+            ]
+            modulus_fields = rows[0][2]
+            prof_vals = []
+            for idx_m, (label, field) in enumerate(zip(headings, modulus_fields)):
+                if field is None or not np.isfinite(field).any():
+                    continue
+                prof = np.trapezoid(field, axis=0) / (field.shape[0] - 1)
+                prof_vals.append(prof[np.isfinite(prof)])
+                st = profile_styles[idx_m % len(profile_styles)]
+                ax_prof.plot(x_line, prof, label=label, **st)
+            panel_label = chr(ord('a') + columns)
+            ax_prof.annotate(f'({panel_label})', xy=(0, 1), xycoords='axes fraction',
+                             xytext=(-33, 6), textcoords='offset points',
+                             ha='left', va='baseline', fontweight='normal')
+            ax_prof.set_title('Width-averaged modulus profile')
+            ax_prof.set_xlabel('x (mm)')
+            ax_prof.set_ylabel('Modulus (MPa)')
+            ax_prof.set_xlim(0.0, length)
+            if prof_vals:
+                all_prof = np.concatenate(prof_vals)
+                y_lo, y_hi = float(all_prof.min()), float(all_prof.max())
+                y_span = max(y_hi - y_lo, 1.0)
+                ax_prof.set_ylim(max(0.0, y_lo - 0.20 * y_span), y_hi + 0.26 * y_span)
+            style_axis(ax_prof, y_ticks=4)
+            from matplotlib.ticker import MaxNLocator
+            ax_prof.yaxis.set_major_locator(MaxNLocator(nbins=4, min_n_ticks=4, steps=[1, 2, 2.5, 4, 5, 6, 8, 10]))
+            ax_prof.legend(frameon=False, ncol=min(len(headings), 3), loc='best', fontsize=8.5)
             save_figure(fig, directory/'figures'/'network_reconstruction_fields', figure_config, fixed_canvas=True)
             plt.close(fig)
 
