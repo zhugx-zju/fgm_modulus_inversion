@@ -254,10 +254,10 @@ NETWORK_SCALING_NOISE_METHODS = (
 )
 NETWORK_ERROR_FIELD_MAX_PERCENT = 20.0
 NETWORK_SCALING_NOISE_PLOT_STYLES = {
-    'fixed_clean': dict(label='Fixed–Clean', color='#8494A3', linestyle='-', marker=None, linewidth=1.36, zorder=2),
-    'fixed_noisy': dict(label='Fixed–Noisy', color='#245575', linestyle='-', marker=None, linewidth=1.56, zorder=3),
-    'equiv_clean': dict(label='Equiv–Clean', color='#089787', linestyle='-', marker=None, linewidth=1.42, zorder=4),
-    'equiv_noisy': dict(label='Equiv–Noisy', color='#D43F17', linestyle='-', marker=None, linewidth=1.80, zorder=5),
+    'fixed_clean': dict(label='Fixed–Clean', color='#9AA5B1', linestyle='--', marker=None, linewidth=1.45, zorder=2),
+    'fixed_noisy': dict(label='Fixed–Noisy', color='#0072B2', linestyle='-', marker=None, linewidth=1.60, zorder=3),
+    'equiv_clean': dict(label='Equiv–Clean', color='#E69F00', linestyle='--', marker=None, linewidth=1.55, zorder=4),
+    'equiv_noisy': dict(label='Equiv–Noisy', color='#D55E00', linestyle='-', marker=None, linewidth=1.85, zorder=5),
 }
 METHOD_COLORS = {'A': '#284B63', 'reference': '#777777'}
 NETWORK_COMPARISON_STYLES = {
