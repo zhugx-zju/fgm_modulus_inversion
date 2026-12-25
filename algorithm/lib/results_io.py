@@ -599,7 +599,7 @@ def plot_modulus_range(directory, configuration):
                 if col == 0:
                     ax.set_ylabel(r'$y$ (mm)')
             colorbars.append(image)
-        for ax, label in zip(axes[:, 0], ('True modulus', r'Uniform $E_{\mathrm{eq}}$', 'Equiv–Noisy')):
+        for ax, label in zip(axes[:, 0], ('True modulus', r'Uniform $E_{\mathrm{eq}}$', 'SN-UNet')):
             ax.annotate(
                 label, xy=(0.0, 0.5), xycoords='axes fraction',
                 xytext=(-44.0, 0.0), textcoords='offset points',

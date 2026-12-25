@@ -18,7 +18,7 @@ def main():
     parser.add_argument('--network-evaluate', action='store_true',
                         help='Evaluate paired checkpoints and noise levels on a dataset split')
     parser.add_argument('--modulus-range', type=Path, metavar='CHECKPOINT',
-                        help='Evaluate Equiv-Noisy on finite-element cases across modulus and load ranges')
+                        help='Evaluate SN-UNet on finite-element cases across modulus and load ranges')
     parser.add_argument('--replot-modulus-range', type=Path, metavar='DIRECTORY',
                         help='Replot the modulus-range comparison from saved fields')
     parser.add_argument('--training-manifest', type=Path,

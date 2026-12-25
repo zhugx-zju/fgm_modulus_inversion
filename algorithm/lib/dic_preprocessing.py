@@ -690,11 +690,14 @@ def plot_network_dic_prediction(directory, figure_config=None, *, adjoint_refere
             if key not in adjoint_values:
                 raise ValueError(f'Adjoint reference is missing {key}')
         predictions['2D Adjoint']=_prediction_fields(adjoint_values,'adjoint')
-    label = metadata.get('model_label', metadata.get('model_name', 'U-Net'))
-    if label == 'MSE':
-        run_name = PureWindowsPath(metadata.get('checkpoint', '')).parent.name
-        styles = getattr(figure_config, 'NETWORK_SCALING_NOISE_PLOT_STYLES', NETWORK_SCALING_NOISE_PLOT_STYLES)
-        label = styles.get(run_name, {}).get('label', 'U-Net')
+    run_name = PureWindowsPath(metadata.get('checkpoint', '')).parent.name
+    styles = getattr(figure_config, 'NETWORK_SCALING_NOISE_PLOT_STYLES', NETWORK_SCALING_NOISE_PLOT_STYLES)
+    if run_name in styles:
+        label = styles[run_name]['label']
+    else:
+        label = metadata.get('model_label', metadata.get('model_name', 'U-Net'))
+        if label == 'MSE':
+            label = 'U-Net'
     predictions[label]=_prediction_fields(values,'pred')
     destination=Path(directory) if output is None else Path(output).resolve()
     if output is not None:
