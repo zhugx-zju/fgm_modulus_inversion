@@ -847,3 +847,111 @@ def _plot_network_dic_fields(directory,inputs,predictions,reference,scale,figure
     for fields, (quantity, unit, differences) in zip(field_rows, error_rows):
         rows.extend((fields, (quantity, unit, [None]+differences)))
     draw(rows, [labels['calibration']] + names)
+
+
+def plot_multistage_axial_strain(
+    cfg,
+    output_dir,
+    *,
+    specimen='central_maximum',
+    run='1',
+    export_subdir='all',
+    stages=(65, 85, 110, 131),
+):
+    """Plot width-averaged normalized DIC axial strain across elastic load stages."""
+    import pandas as pd
+    from matplotlib.ticker import FixedLocator
+
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    dic_dir = Path(cfg.EXPERIMENT_ROOT) / 'dic' / specimen / str(run) / export_subdir
+    pred_dir = (
+        Path(cfg.RESULTS_ROOT)
+        / 'dic_experiment'
+        / specimen
+        / 'network_prediction'
+        / 'equiv_noisy'
+    )
+
+    inp = np.load(pred_dir / 'input.npz')
+    pred = np.load(pred_dir / 'prediction.npz')
+    ny, nx = pred['E_reference'].shape
+    coords = inp['coordinates'].reshape(ny, nx, 2)
+    x_grid = coords[0, :, 0] - coords[0, 0, 0]
+    e_ref = np.trapezoid(pred['E_reference'], axis=0) / (ny - 1)
+    changes = np.where(np.abs(np.diff(e_ref)) > 1.0)[0]
+    bounds = [0.0] + [0.5 * (x_grid[i] + x_grid[i + 1]) for i in changes] + [float(x_grid[-1])]
+    length = bounds[-1]
+
+    def _read_stage(stage_idx):
+        df = pd.read_csv(dic_dir / f'stage_{int(stage_idx):05d}_comdata.csv', skiprows=3, encoding='utf-8')
+        df.columns = ['row', 'col', 'X', 'Y', 'DX', 'DY', 'U', 'EXX', 'EYY', 'EXY']
+        df['y_ref'] = df['Y'] - df['DY']
+        grouped = (
+            df.groupby('row')
+            .agg(y_ref=('y_ref', 'mean'), dy=('DY', 'mean'), eyy=('EYY', 'mean'))
+            .sort_values('y_ref')
+        )
+        x = grouped['y_ref'].to_numpy()
+        x = x - x[0]
+        u = grouped['dy'].to_numpy()
+        if u[-1] < u[0]:
+            u = -u
+        return x, u, grouped['eyy'].to_numpy()
+
+    x_pk, u_pk, _ = _read_stage(stages[-1])
+    eg_pk = (u_pk[-1] - u_pk[0]) / (x_pk[-1] - x_pk[0])
+
+    infill_seq = cfg.dic_adjoint_acquisitions['infill_by_specimen'].get(specimen)
+    infill_labels = [f'{int(v)}%' for v in infill_seq] if infill_seq else []
+
+    with publication_style():
+        fig, ax = plt.subplots(1, 1, figsize=(6.2, 2.85), dpi=300)
+        fig.subplots_adjust(left=0.10, right=0.985, bottom=0.17, top=0.89)
+
+        if len(bounds) >= 6:
+            ax.axvspan(bounds[2], bounds[3], color='#fde0dd', alpha=0.35, zorder=0)
+            ax.axvspan(bounds[4], bounds[5], color='#deebf7', alpha=0.45, zorder=0)
+        for b in bounds[1:-1]:
+            ax.axvline(b, color='#999999', linestyle=':', linewidth=0.75, zorder=1)
+
+        colors = ['#9ecae1', '#4292c6', '#08519c', '#D55E00']
+        lws = [1.3, 1.4, 1.5, 1.9]
+        lss = ['-', '-', '--', '-']
+
+        for idx, st in enumerate(stages):
+            x, u, eyy = _read_stage(st)
+            eg = (u[-1] - u[0]) / (x[-1] - x[0])
+            pct = int(round(eg / eg_pk * 100))
+            valid = eyy != 0
+            eyy_norm = eyy[valid] / eyy[valid].mean()
+            lbl = f'{pct}% peak ({eg*1e6:,.0f} $\\mu\\varepsilon$)'
+            ax.plot(
+                x[valid],
+                eyy_norm,
+                color=colors[idx % len(colors)],
+                linewidth=lws[idx % len(lws)],
+                linestyle=lss[idx % len(lss)],
+                label=lbl,
+                zorder=3,
+            )
+
+        for i, il in enumerate(infill_labels):
+            if i + 1 < len(bounds):
+                xm = 0.5 * (bounds[i] + bounds[i + 1])
+                ax.text(xm, 1.72, il, ha='center', va='top', fontsize=7.5, color='#555555')
+
+        ax.set_xlim(0.0, length)
+        ax.set_ylim(0.24, 1.78)
+        ax.set_xlabel('x (mm)')
+        ax.set_ylabel(r'Normalized axial strain $\bar{\varepsilon}_{xx}(x)/\bar{\varepsilon}_{\mathrm{glob}}$')
+        ax.set_title('Width-averaged DIC axial strain across elastic load levels')
+        style_axis(ax, x_ticks=5, y_ticks=4)
+        ax.yaxis.set_major_locator(FixedLocator([0.4, 0.8, 1.2, 1.6]))
+        ax.legend(frameon=False, loc='lower center', ncol=2, fontsize=7.5, columnspacing=1.4, handlelength=2.0)
+
+        stem = output_dir / 'multistage_axial_strain'
+        save_figure(fig, stem, fixed_canvas=True)
+        plt.close(fig)
+
+    return {'figure': stem.with_suffix('.pdf')}
