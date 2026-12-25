@@ -10,7 +10,6 @@ from scipy.stats import linregress
 
 from .experiment_data import file_sha256
 from .results_io import save_run, publication_style, save_figure, style_axis
-from .calibration_reference import calibration_trend
 from .tensile_calibration import Settings, Specimen, candidate_windows, evaluate_fit, read_blocks
 
 
@@ -216,8 +215,6 @@ def plot_calibration_results(output, figure_config=None, output_dir=None):
     output = Path(output)
     destination = Path(output_dir) if output_dir is not None else output
     rows = pd.read_csv(output/'fit_results.csv')
-    import json
-    metadata = json.loads((output/'run_metadata.json').read_text(encoding='utf-8'))
     cfg = figure_config
     with publication_style(cfg) as options, np.load(output/'fields.npz') as saved:
         colors = options['calibration_colors']
@@ -246,22 +243,14 @@ def plot_calibration_results(output, figure_config=None, output_dir=None):
             edgecolors='white', linewidths=.4, alpha=.85, label='Individual specimens', zorder=3)
         group_statistics = ax.errorbar(
             groups.infill_percent, groups.mean_E_MPa, yerr=groups.sd_E_MPa,
-            fmt='o', color=colors['mean'], capsize=3, label='Group mean ± SD', zorder=4)
+            fmt='o--', color=colors['mean'], capsize=3, label='Mean ± SD', zorder=4)
         legend_handles = [group_statistics, specimen_points]
-        if len(groups) >= 2:
-            infill = np.linspace(groups.infill_percent.min(), groups.infill_percent.max(), 401)
-            method = metadata['configuration'].get('CALIBRATION_TREND_METHOD', 'natural_cubic')
-            trend = calibration_trend(groups, infill, method)
-            interpolation, = ax.plot(
-                infill, trend, color=colors['trend'], ls='--', label='Cubic spline interpolation')
-            legend_handles.append(interpolation)
-            pd.DataFrame(dict(infill_percent=infill, E_MPa=trend)).to_csv(destination/'infill_trend.csv', index=False)
         for group in groups.itertuples():
             maximum = rows.loc[rows.infill_percent == group.infill_percent, 'modulus_mpa'].max()
             upper = max(maximum, group.mean_E_MPa+group.sd_E_MPa)
             ax.annotate(f'n={group.n}', (group.infill_percent, upper),
                         xytext=(0, 6), textcoords='offset points', ha='center', fontsize=8)
-        ax.set(xlabel='Infill (%)', ylabel="Young's modulus (MPa)")
+        ax.set(xlabel='Infill density (%)', ylabel="Young's modulus (MPa)")
         style_axis(ax, y_ticks=5)
         ax.yaxis.set_major_formatter(StrMethodFormatter('{x:,g}'))
         ax.set_xticks(groups.infill_percent)
