@@ -717,10 +717,12 @@ def _plot_sample_fields(directory, frame, metadata, methods, styles, options, co
                                         transform=ax.transAxes,fontsize=9)
                             elif kind=='relative_error':
                                 error=indexed.loc[(sid,noise,method)]
-                                ax.text(.012,.94,rf'$L_1={error:.2f}\%$',transform=ax.transAxes,
-                                        ha='left',va='top',fontsize=badge_size,color='white',
-                                        bbox=dict(facecolor='black',alpha=.45,edgecolor='none',
-                                                  boxstyle='square,pad=0.06'))
+                                ax.annotate(rf'$L_1={error:.2f}\%$',xy=(0.,1.),xycoords='axes fraction',
+                                            xytext=(1.6,-1.6),textcoords='offset points',
+                                            ha='left',va='top',fontsize=badge_size,color='white',
+                                            bbox=dict(facecolor='black',alpha=.45,edgecolor='none',
+                                                      boxstyle='square,pad=0.22'),
+                                            clip_on=True)
                         axes[row,0].text(-.05,.50,rf'$\delta={noise:g}\%$',transform=axes[row,0].transAxes,
                                          ha='right',va='center',fontsize=10.8)
                         axes[row,0].annotate(f'({chr(97+row)})',xy=(0.,1.),xycoords='axes fraction',
